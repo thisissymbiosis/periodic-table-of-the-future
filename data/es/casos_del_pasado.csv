@@ -1,0 +1,150 @@
+id,nombre,sector,anio_origen,anio_llegada,resultado,min_95,min_80,max_80,max_95,p_llegada_2026,dentro_95,dentro_95_si_llego,fechado
+1,Sextante de reflexión,Espacio,1731,1760,llegó,1732,1733,1897,1985,0.408,1,1,decide un tercero
+2,Cronómetro marino,Espacio,1736,1840,llegó,1737,1740,1920,1993,0.378,1,1,decide un tercero
+3,Piscicultura por fecundación artificial,Biotecnología y neuro,1765,1874,llegó,1767,1772,1908,1984,0.492,1,1,dos coinciden
+4,Alumbrado por gas de hulla,Energía,1785,1821,llegó,1788,1793,1940,1999,0.423,1,1,decide un tercero
+5,Lámpara de arco entre carbones,Energía,1802,1890,llegó,1805,1812,1959,2006,0.358,1,1,decide un tercero
+6,Tricotosa circular,Robótica y movilidad,1816,1864,llegó,1819,1825,1970,2010,0.321,1,1,dos coinciden
+7,Aritmómetro de cilindros escalonados (tipo Thomas),Inteligencia artificial,1820,1872,llegó,1823,1830,1973,2011,0.306,1,1,dos coinciden
+8,Monorraíl suspendido,Robótica y movilidad,1825,,pendiente,1831,1840,1970,2009,0.522,1,,dos coinciden
+9,Máquina de hielo por compresión de vapor,"Clima, agua y alimentos",1834,1892,llegó,1840,1850,1977,2012,0.494,1,1,dos coinciden
+10,Rotativa de papel continuo,Sociedad digital,1835,1875,llegó,1842,1853,1979,2012,0.526,1,1,una sola
+11,Máquina parlante Euphonia,Inteligencia artificial,1840,,fracasó,1849,1861,1983,2014,0.565,1,,dos coinciden
+12,Martillo pilón de vapor,Robótica y movilidad,1840,1856,llegó,1850,1862,1984,2014,0.558,1,1,dos coinciden
+13,Lámpara con reflector de Avery,Medicina y longevidad,1846,,fracasó,1856,1868,1988,2015,0.533,1,,dos coinciden
+14,Pasta de papel a la sosa,Materiales y fabricación,1851,1866,llegó,1860,1872,1991,2016,0.515,1,1,una sola
+15,Dirigible con máquina de vapor,Espacio,1852,,fracasó,1862,1875,1991,2016,0.56,1,,dos coinciden
+16,Correo neumático urbano,Sociedad digital,1853,1884,llegó,1863,1877,1993,2017,0.536,1,1,decide un tercero
+17,Colorantes de anilina,Materiales y fabricación,1856,1868,llegó,1863,1872,1989,2016,0.519,1,1,dos coinciden
+18,Batería recargable de plomo,Energía,1859,1910,llegó,1866,1875,1990,2016,0.53,1,1,dos coinciden
+19,Parkesina,Materiales y fabricación,1862,,fracasó,1867,1874,1989,2016,0.495,1,,dos coinciden
+20,Alcantarillado neumático de Liernur,"Clima, agua y alimentos",1869,,fracasó,1874,1881,1987,2015,0.559,1,,dos coinciden
+21,Injerto de vid sobre pie americano,Biotecnología y neuro,1871,1889,llegó,1876,1883,1990,2016,0.527,1,1,dos coinciden
+22,Alumbrado ferroviario con gas Pintsch,Energía,1871,1897,llegó,1876,1881,1978,2011,0.642,1,1,dos coinciden
+23,Aparato de sondeo profundo de Kelvin,Espacio,1872,1880,llegó,1878,1886,1990,2016,0.603,1,1,decide un tercero
+24,Transporte marítimo de carne refrigerada,"Clima, agua y alimentos",1876,1895,llegó,1880,1886,1988,2015,0.625,1,1,decide un tercero
+25,Compás magnético compensado de Kelvin,Espacio,1876,1887,llegó,1880,1886,1989,2016,0.636,1,1,dos coinciden
+26,Levadura de cerveza contra insectos,Biotecnología y neuro,1879,,fracasó,1883,1889,1989,2016,0.639,1,,dos coinciden
+27,Disco parabólico solar con motor,Energía,1884,,pendiente,1888,1892,1987,2015,0.664,1,,decide un tercero
+28,Comptómetro,Inteligencia artificial,1885,1909,llegó,1889,1894,1989,2016,0.642,1,1,dos coinciden
+29,Horno eléctrico Cowles de aleaciones de aluminio,Materiales y fabricación,1885,1887,llegó,1888,1893,1985,2014,0.693,0,0,decide un tercero
+30,Ozonización del agua potable,"Clima, agua y alimentos",1886,1970,llegó,1890,1895,1992,2017,0.588,1,1,decide un tercero
+31,Linotipia,Sociedad digital,1886,1896,llegó,1889,1894,1985,2014,0.707,1,1,dos coinciden
+32,Manguito incandescente Welsbach,Energía,1886,1893,llegó,1890,1894,1989,2015,0.653,1,1,decide un tercero
+33,Cianuración del oro,Materiales y fabricación,1887,1895,llegó,1889,1892,1978,2011,0.719,1,1,dos coinciden
+34,Hongo contra la chinche de los cereales,Biotecnología y neuro,1889,,fracasó,1891,1893,1978,2011,0.713,1,,dos coinciden
+35,Calculadora de multiplicación directa (Millionaire),Inteligencia artificial,1889,1905,llegó,1891,1894,1984,2014,0.654,1,1,dos coinciden
+36,Ferrocarril bicicleta de Boynton,Robótica y movilidad,1890,,fracasó,1892,1895,1981,2012,0.712,1,,dos coinciden
+37,Lámpara de alta frecuencia sin filamento,Energía,1891,,pendiente,1893,1896,1985,2014,0.684,1,,dos coinciden
+38,Carborundo,Materiales y fabricación,1891,1910,llegó,1893,1895,1979,2011,0.727,1,1,decide un tercero
+39,Carburo de calcio en horno eléctrico,Materiales y fabricación,1892,1898,llegó,1894,1896,1980,2012,0.738,1,1,dos coinciden
+40,Galalita,Materiales y fabricación,1893,1923,llegó,1895,1897,1980,2012,0.741,1,1,decide un tercero
+41,Escalera mecánica,Robótica y movilidad,1896,1950,llegó,1898,1901,1983,2013,0.737,1,1,una sola
+42,Inseminación artificial del ganado,Biotecnología y neuro,1899,1950,llegó,1901,1904,1982,2012,0.756,1,1,decide un tercero
+43,Procesado de alimentos por alta presión,"Clima, agua y alimentos",1899,,pendiente,1901,1904,1987,2014,0.713,1,,dos coinciden
+44,Sonido óptico grabado en película,Sociedad digital,1900,1930,llegó,1902,1905,1982,2012,0.778,1,1,dos coinciden
+45,Radiotelegrafía transoceánica,Sociedad digital,1901,1914,llegó,1903,1906,1983,2012,0.772,1,1,decide un tercero
+46,Aire acondicionado con control de humedad,"Clima, agua y alimentos",1902,1952,llegó,1904,1907,1988,2015,0.73,1,1,dos coinciden
+47,Anestesia eléctrica,Medicina y longevidad,1902,,fracasó,1904,1907,1988,2015,0.67,1,,dos coinciden
+48,Aeroplano con motor de gasolina,Espacio,1903,1916,llegó,1905,1908,1989,2015,0.698,1,1,dos coinciden
+49,Central geotérmica de vapor seco,Energía,1904,1973,llegó,1906,1909,1986,2014,0.75,1,1,decide un tercero
+50,Lámpara de filamento de wolframio,Energía,1904,1914,llegó,1906,1909,1986,2014,0.75,1,1,dos coinciden
+51,Radar de detección de buques,Espacio,1904,1945,llegó,1906,1909,1990,2015,0.694,1,1,una sola
+52,Baquelita,Materiales y fabricación,1907,1918,llegó,1909,1911,1984,2013,0.762,1,1,dos coinciden
+53,Tren de levitación magnética,Robótica y movilidad,1912,,pendiente,1914,1917,1990,2015,0.743,1,,decide un tercero
+54,Licuefacción de carbón,Energía,1913,,pendiente,1915,1919,1991,2016,0.749,1,,decide un tercero
+55,Congelación rápida de alimentos,"Clima, agua y alimentos",1917,1950,llegó,1919,1922,1995,2017,0.725,1,1,decide un tercero
+56,Válvula múltiple integrada Loewe 3NF,Computación,1926,1927,llegó,1928,1930,1995,2017,0.736,0,1,dos coinciden
+57,Mejora vegetal por mutación con radiación,Biotecnología y neuro,1928,1968,llegó,1930,1932,1993,2016,0.764,1,1,dos coinciden
+58,Insecticida de Bacillus thuringiensis,Biotecnología y neuro,1929,1982,llegó,1931,1933,1993,2016,0.757,1,1,dos coinciden
+59,Memoria de tambor magnético,Computación,1932,1953,llegó,1933,1935,1991,2015,0.778,1,1,dos coinciden
+60,Casa prefabricada de acero esmaltado,"Clima, agua y alimentos",1933,,fracasó,1935,1938,2004,2020,0.628,1,,dos coinciden
+61,Cinta magnética de soporte plástico,Computación,1935,1950,llegó,1936,1938,1994,2016,0.76,1,1,dos coinciden
+62,Baño prefabricado de una pieza de Fuller,"Clima, agua y alimentos",1936,,fracasó,1938,1941,2005,2020,0.614,1,,dos coinciden
+63,Hibernación médica de corta duración,Medicina y longevidad,1937,2014,llegó,1939,1942,2006,2021,0.546,1,1,una sola
+64,Magnetrón de cavidades,Computación,1938,1943,llegó,1939,1941,1997,2018,0.731,1,1,dos coinciden
+65,Terapia electroconvulsiva,Medicina y longevidad,1938,1941,llegó,1940,1943,2006,2021,0.537,1,1,decide un tercero
+66,Destilador solar portátil para botes salvavidas,"Clima, agua y alimentos",1942,1946,llegó,1944,1946,2006,2021,0.59,1,1,una sola
+67,Navegador hiperbólico Decca,Espacio,1942,1960,llegó,1944,1946,2005,2020,0.638,1,1,decide un tercero
+68,Central geotérmica de ciclo binario,Energía,1943,2007,llegó,1945,1947,2004,2020,0.658,1,1,decide un tercero
+69,Riñón artificial,Medicina y longevidad,1943,1988,llegó,1945,1947,2005,2020,0.589,1,1,dos coinciden
+70,Recuperación de petróleo con microbios,Biotecnología y neuro,1947,,pendiente,1949,1951,2004,2020,0.666,1,,dos coinciden
+71,Transistor bipolar,Computación,1947,1958,llegó,1948,1950,2003,2019,0.692,1,1,dos coinciden
+72,Ordenador analógico electrónico de propósito general,Inteligencia artificial,1947,1955,llegó,1949,1951,2005,2020,0.664,1,1,dos coinciden
+73,Vidrio fotograbable Fotoform,Materiales y fabricación,1947,,pendiente,1948,1950,2002,2019,0.711,1,,decide un tercero
+74,Monitor médico portátil con radio,Medicina y longevidad,1948,1970,llegó,1950,1952,2007,2021,0.579,1,1,dos coinciden
+75,Ordenador hidráulico de economía (MONIAC),Inteligencia artificial,1949,,fracasó,1951,1953,2005,2020,0.66,1,,dos coinciden
+76,Hemoglobina libre como sustituto de la sangre,Medicina y longevidad,1949,,pendiente,1951,1953,2007,2021,0.569,1,,decide un tercero
+77,Vacuna de virus vivo atenuado contra la polio,Medicina y longevidad,1950,1961,llegó,1952,1954,2008,2021,0.59,1,1,dos coinciden
+78,Transferencia de embriones en ganado,Biotecnología y neuro,1951,1978,llegó,1953,1955,2006,2020,0.683,1,1,dos coinciden
+79,Vitrocerámica nucleada con titania,Materiales y fabricación,1952,1960,llegó,1954,1955,2004,2020,0.727,1,1,dos coinciden
+80,Máquina herramienta de control numérico,Robótica y movilidad,1952,1983,llegó,1954,1956,2008,2021,0.645,1,1,dos coinciden
+81,Lixiviación bacteriana de cobre y uranio,Biotecnología y neuro,1954,1966,llegó,1956,1958,2007,2021,0.677,1,1,dos coinciden
+82,Carne vegetal de soja texturizada,"Clima, agua y alimentos",1954,1973,llegó,1956,1959,2010,2022,0.622,1,1,dos coinciden
+83,Criotrón (conmutador superconductor),Computación,1954,,fracasó,1955,1957,2004,2020,0.743,1,,dos coinciden
+84,Avión de rotores basculantes,Espacio,1954,2008,llegó,1956,1959,2010,2022,0.633,1,1,dos coinciden
+85,Memoria de cuerda de núcleos (core rope),Computación,1957,1967,llegó,1959,1960,2006,2020,0.726,1,1,dos coinciden
+86,Bolsa esterilizable flexible,"Clima, agua y alimentos",1959,1973,llegó,1961,1964,2012,2022,0.591,1,1,dos coinciden
+87,Transistor MOS,Computación,1959,1972,llegó,1961,1962,2006,2020,0.734,1,1,dos coinciden
+88,Perceptrón de circuitos analógicos (Mark I),Inteligencia artificial,1959,,fracasó,1961,1963,2010,2022,0.658,1,,dos coinciden
+89,Robot industrial programable,Robótica y movilidad,1959,1983,llegó,1961,1964,2011,2022,0.607,1,1,dos coinciden
+90,Vehículo de pila de combustible,Robótica y movilidad,1959,,pendiente,1961,1964,2011,2022,0.606,1,,una sola
+91,Jardinería atómica de aficionados,Biotecnología y neuro,1960,,fracasó,1962,1964,2010,2022,0.644,1,,dos coinciden
+92,Búsqueda jurídica automatizada,Sociedad digital,1960,1984,llegó,1962,1964,2009,2021,0.691,1,1,decide un tercero
+93,Enseñanza por terminales PLATO,Sociedad digital,1960,,fracasó,1962,1964,2009,2021,0.693,1,,dos coinciden
+94,Propulsor iónico para naves espaciales,Espacio,1962,2000,llegó,1964,1967,2012,2023,0.614,1,1,dos coinciden
+95,Diseño asistido por ordenador interactivo,Robótica y movilidad,1962,1986,llegó,1964,1967,2012,2023,0.598,1,1,dos coinciden
+96,Almacén automático con transelevadores,Robótica y movilidad,1962,1985,llegó,1964,1967,2012,2023,0.599,1,1,dos coinciden
+97,Hormigón reforzado con fibras,Materiales y fabricación,1963,1980,llegó,1965,1967,2009,2021,0.695,1,1,una sola
+98,Panel de plasma,Computación,1964,2007,llegó,1966,1968,2010,2022,0.692,1,1,dos coinciden
+99,Avión con ventiladores en las alas,Espacio,1964,,pendiente,1966,1969,2013,2023,0.601,1,,dos coinciden
+100,Gas de esquisto por fracturación hidráulica,Energía,1965,2010,llegó,1967,1970,2013,2023,0.594,1,1,decide un tercero
+101,Clasificadora postal con lectura óptica,Inteligencia artificial,1965,1984,llegó,1967,1969,2012,2022,0.629,1,1,dos coinciden
+102,Pulmón artificial implantable,Medicina y longevidad,1965,,pendiente,1967,1970,2013,2023,0.552,1,,una sola
+103,Jarabe de fructosa con enzima inmovilizada,Biotecnología y neuro,1969,1978,llegó,1971,1973,2014,2023,0.617,1,1,dos coinciden
+104,Desfibrilador automático implantable,Medicina y longevidad,1969,1998,llegó,1971,1974,2015,2023,0.518,1,1,dos coinciden
+105,Marcapasos nuclear,Medicina y longevidad,1969,,fracasó,1971,1974,2015,2023,0.521,1,,dos coinciden
+106,Sensor de imagen CCD,Computación,1970,1986,llegó,1972,1974,2012,2022,0.699,1,1,dos coinciden
+107,Disquete flexible,Computación,1970,1982,llegó,1972,1974,2012,2022,0.697,1,1,dos coinciden
+108,Memoria de datos CCD,Computación,1970,,fracasó,1972,1973,2012,2022,0.7,1,,dos coinciden
+109,Videodisco,Sociedad digital,1972,,pendiente,1974,1976,2015,2023,0.63,1,,dos coinciden
+110,Cámara de compensación automatizada,Sociedad digital,1972,2001,llegó,1974,1976,2015,2023,0.629,1,1,dos coinciden
+111,Alga espirulina como fuente de proteína,"Clima, agua y alimentos",1974,,pendiente,1976,1979,2017,2024,0.555,1,,dos coinciden
+112,Fusión por láser,Energía,1974,,pendiente,1976,1979,2016,2024,0.574,1,,dos coinciden
+113,Almacenamiento eléctrico mediante hidrógeno,Energía,1974,,pendiente,1976,1979,2016,2024,0.572,1,,decide un tercero
+114,Identificación biométrica automática de personas,Inteligencia artificial,1974,2004,llegó,1976,1979,2016,2024,0.587,1,1,dos coinciden
+115,Pantalla electroforética (papel electrónico),Computación,1975,2010,llegó,1977,1979,2014,2023,0.669,1,1,dos coinciden
+116,Tarjeta de débito en comercios,Sociedad digital,1975,2004,llegó,1977,1979,2016,2024,0.609,1,1,dos coinciden
+117,Central solar en satélite con envío por microondas,Energía,1975,,pendiente,1977,1980,2017,2024,0.569,1,,dos coinciden
+118,Difusión directa por satélite a hogares,Espacio,1975,1997,llegó,1977,1980,2017,2024,0.563,1,1,dos coinciden
+119,Compuestos cerámicos de fibra continua,Materiales y fabricación,1975,2018,llegó,1977,1979,2015,2023,0.641,1,1,decide un tercero
+120,Aparato electrónico de habla para personas mudas,Medicina y longevidad,1975,1990,llegó,1977,1980,2017,2024,0.522,1,1,dos coinciden
+121,Motor de hélices abiertas (propfan),Espacio,1976,,pendiente,1978,1981,2017,2024,0.554,1,,dos coinciden
+122,Televisión interactiva vecinal por fibra óptica,Sociedad digital,1978,,fracasó,1980,1983,2017,2024,0.583,1,,dos coinciden
+123,Posicionamiento por satélite GPS,Espacio,1978,1998,llegó,1980,1983,2018,2024,0.542,1,1,dos coinciden
+124,Sistema experto de prospección minera (PROSPECTOR),Inteligencia artificial,1979,,fracasó,1981,1984,2018,2024,0.553,1,,una sola
+125,Compra por televisión desde casa,Sociedad digital,1981,1993,llegó,1983,1986,2018,2024,0.554,1,1,dos coinciden
+126,Fecundación in vitro en vacuno,Biotecnología y neuro,1982,2010,llegó,1984,1986,2018,2024,0.571,1,1,dos coinciden
+127,Semilla sintética de embriones encapsulados,Biotecnología y neuro,1982,,pendiente,1984,1986,2018,2024,0.57,1,,dos coinciden
+128,Control de trenes por lógica difusa,Inteligencia artificial,1982,,pendiente,1984,1987,2019,2024,0.528,1,,una sola
+129,Lector óptico de pasaportes,Inteligencia artificial,1984,2003,llegó,1986,1989,2019,2024,0.538,1,1,una sola
+130,Fábrica sin personal totalmente integrada,Robótica y movilidad,1984,,pendiente,1987,1989,2020,2025,0.485,1,,una sola
+131,Caja de luz contra la depresión estacional,Medicina y longevidad,1984,2004,llegó,1987,1989,2020,2025,0.441,1,1,decide un tercero
+132,Combinación fenfluramina-fentermina,Medicina y longevidad,1984,1996,llegó,1987,1989,2020,2025,0.443,1,1,dos coinciden
+133,Sistema experto de estrategia empresarial (Alacrity),Inteligencia artificial,1986,,fracasó,1988,1991,2020,2025,0.523,1,,una sola
+134,Impresión 3D por filamento fundido,Robótica y movilidad,1988,2014,llegó,1990,1993,2021,2025,0.48,1,1,dos coinciden
+135,Biorreactor de membrana sumergida,"Clima, agua y alimentos",1989,2009,llegó,1992,1994,2021,2025,0.437,1,1,dos coinciden
+136,Minería de datos comercial,Inteligencia artificial,1990,1998,llegó,1992,1995,2021,2025,0.478,1,1,una sola
+137,Fabricación por láminas pegadas y recortadas,Robótica y movilidad,1991,1994,llegó,1993,1996,2021,2025,0.451,1,1,decide un tercero
+138,Casete compacta digital DCC,Sociedad digital,1992,,fracasó,1994,1996,2021,2025,0.482,1,,dos coinciden
+139,Detección de fraude con tarjetas por redes neuronales,Inteligencia artificial,1992,1996,llegó,1994,1997,2021,2025,0.448,1,1,dos coinciden
+140,Aluminio colado con partículas cerámicas Duralcan,Materiales y fabricación,1993,,pendiente,1995,1997,2021,2025,0.532,1,,decide un tercero
+141,Imagen por tensor de difusión,Medicina y longevidad,1994,2019,llegó,1996,1998,2022,2025,0.398,1,1,dos coinciden
+142,Gasificación de basuras por plasma,"Clima, agua y alimentos",1997,,pendiente,1999,2001,2023,2025,0.37,1,,dos coinciden
+143,Disco fluorescente multicapa (FMD),Computación,1999,,fracasó,2001,2002,2022,2025,0.483,1,,dos coinciden
+144,Memoria de puntas microscópicas (Millipede),Computación,1999,,fracasó,2001,2002,2022,2025,0.483,1,,decide un tercero
+145,Escudo de frenado inflable,Espacio,2000,,pendiente,2002,2004,2023,2026,0.381,1,,dos coinciden
+146,Pódcast,Sociedad digital,2001,2009,llegó,2003,2005,2023,2026,0.42,1,1,una sola
+147,Seda de araña en leche de cabra (BioSteel),Biotecnología y neuro,2002,,pendiente,2004,2006,2023,2026,0.399,1,,dos coinciden
+148,Cable eléctrico de nanotubos de carbono,Materiales y fabricación,2002,,pendiente,2004,2005,2023,2026,0.437,1,,dos coinciden
+149,Buscador en tiempo real de redes sociales,Sociedad digital,2008,2010,llegó,2010,2011,2024,2026,0.329,1,1,una sola

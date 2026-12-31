@@ -1,0 +1,331 @@
+id_oficio,tarea,peso,podria_hacer_maquina,tecnologias
+adm,"Introducir y actualizar datos en archivos, inventarios, listas de correo y bases de datos",22,95,Ag
+adm,"Atender llamadas y consultas de clientes y compañeros, tomar recados y pasar avisos",18,82,Ag
+adm,"Reunir, copiar, ordenar, archivar y localizar documentos de la oficina",14,75,Ag Hu
+adm,"Abrir, clasificar y repartir el correo, y contestar la correspondencia",12,75,Ag Hu
+adm,"Escribir, dar formato, corregir y revisar documentos e informes con el ordenador",12,95,Ia
+adm,"Preparar y enviar facturas, contratos, formularios y notas de gastos, y llevar cuentas básicas",10,95,Ag
+adm,"Llevar agendas, fijar citas y turnos, y preparar órdenes del día y actas",7,95,Ag
+adm,"Pedir y controlar material, hacer recados y manejar copiadoras, escáneres y otros equipos",5,67,Ag Hu
+con,Tramitar facturas y asignar cada apunte a su cuenta contable,22,95,Ag
+con,"Revisar cuentas, localizar descuadres y conciliar las diferencias",18,75,Ag
+con,Calcular impuestos y preparar las declaraciones de los clientes,20,82,Ag
+con,Hacer asientos de ajuste y elaborar estados financieros y cuentas anuales,12,75,Ag
+con,"Comprobar que registros, nóminas y controles cumplen las normas y detectar irregularidades",9,75,Ag
+con,Elaborar presupuestos y comparar ingresos y gastos previstos con los reales,6,75,Ag
+con,"Informar y asesorar a clientes o directivos sobre asuntos contables, financieros y fiscales",10,50,Ia Ag
+con,Representar a clientes ante la administración tributaria,3,25,Ag
+tel,Hablar por teléfono con clientes para informar de productos y servicios o recoger quejas,32,95,Ia Ag
+tel,"Llamar a particulares o empresas para vender, siguiendo o adaptando un guion",17,75,Ag
+tel,"Registrar en el sistema cada contacto, consulta, queja, pedido y acción realizada",17,95,Ag
+tel,"Tramitar altas, bajas, contratos, cambios de datos, cargos y cobros en el ordenador",13,95,Ag
+tel,"Resolver reclamaciones de servicio o factura mediante cambios, devoluciones o ajustes",10,75,Ag
+tel,Volver a contactar con clientes para dar respuesta y comprobar que el problema quedó resuelto,7,95,Ag
+tel,Derivar a otros departamentos las reclamaciones sin resolver,4,95,Ag
+tra,Leer textos escritos y reescribirlos en otro idioma conservando sentido y estilo,42,88,Ia
+tra,"Corregir, editar y revisar textos ya traducidos",18,75,Ia
+tra,"Consultar diccionarios, bancos de términos y otras referencias, y recopilar terminología",12,95,Ia Ag
+tra,Comprobar que los términos técnicos son correctos y coherentes entre versiones,8,95,Ia
+tra,Adaptar programas informáticos y documentación técnica a otro idioma y cultura,10,75,Ag
+tra,"Cotejar el original o consultar al autor para aclarar contenido, matices y contexto",5,75,Ag Ia
+tra,"Tratar con el cliente requisitos y tarifas, y proteger la confidencialidad del material",5,50,Ag
+red,"Escribir noticias, crónicas y guiones para su publicación o emisión",30,75,Ia
+red,"Investigar antecedentes y contrastar datos en archivos, documentos y registros públicos",17,75,Ag
+red,Concertar y hacer entrevistas a fuentes y personas informadas,14,33,Ag
+red,"Seguir la actualidad, valorar avisos y proponer o recibir temas",10,75,Ag
+red,"Revisar notas, elegir el material y decidir enfoque, extensión y formato",9,50,Ia
+red,"Corregir textos y ajustarlos a la edición, al tiempo o al espacio disponible",9,95,Ia
+red,"Acudir al lugar de la noticia, hacer fotos o vídeo y enviar la información",7,25,Hu Ia
+red,"Cultivar fuentes y hablar con editores, lectores y público",4,25,Ag Ia
+dis,"Componer maquetas en el ordenador, fijando tamaño y posición de imágenes, texto y tipografía",28,88,Ia
+dis,"Crear logotipos, ilustraciones, gráficos e imágenes con programas de diseño",22,75,Ia
+dis,"Desarrollar conceptos, bocetos y muestras de diseño",13,75,Ia
+dis,Revisar diseños finales y rehacerlos según los comentarios de clientes o superiores,14,75,Ia
+dis,Preparar archivos digitales para imprenta y dar indicaciones a quienes montan el trabajo,9,82,Ag
+dis,Reunirse con clientes para acordar el diseño,7,25,Ia Ag
+dis,"Investigar el público destinatario, programas nuevos e ideas de diseño",4,75,Ag
+dis,"Mantener un archivo de imágenes, fotos y trabajos anteriores",3,95,Ag
+pro,Escribir y actualizar programas a partir de requisitos o diagramas,22,88,Ag
+pro,"Localizar y corregir errores, y volver a comprobar el resultado",18,88,Ag
+pro,Modificar y ampliar programas existentes para adaptarlos o mejorar su rendimiento,15,82,Ag
+pro,"Analizar necesidades de usuarios y diseñar el sistema según coste, plazo y rendimiento",12,58,Ag
+pro,"Hacer pruebas y validaciones, y revisar el código de otros programadores",11,75,Ag
+pro,"Reunirse con ingenieros, responsables y clientes sobre diseño, límites y estado del proyecto",13,25,Ag Ia
+pro,"Documentar el código y redactar informes, especificaciones y manuales",5,95,Ia Ag
+pro,Coordinar instalaciones y ayudar a usuarios y operadores a resolver problemas,4,75,Ag
+abo,"Redactar y revisar contratos, testamentos, escrituras y otros documentos jurídicos",20,75,Ia
+abo,"Redactar demandas, escritos procesales, dictámenes y recursos",15,75,Ia Ag
+abo,"Buscar y estudiar leyes, sentencias y registros aplicables al caso",18,95,Ag
+abo,"Asesorar a clientes sobre derechos, operaciones, responsabilidad y pleitos",14,50,Ia
+abo,"Entrevistar a clientes y testigos, reunir pruebas y revisar la documentación del caso",10,50,Ag
+abo,Valorar el resultado probable y preparar la estrategia y los argumentos,7,50,Ia Ag
+abo,"Representar a clientes ante tribunales y organismos, presentar pruebas e interrogar testigos",6,25,Ia
+abo,Negociar acuerdos y contratos con la otra parte,5,25,Ag
+abo,Gestionar el despacho y supervisar al personal de apoyo,5,50,Ag
+fin,Construir y usar modelos financieros para resolver problemas o medir el efecto de operaciones,22,75,Ag
+fin,Preparar gráficos y tablas en hojas de cálculo para informes técnicos,18,95,Ia Ag
+fin,"Redactar y presentar informes sobre empresas, sectores y tendencias económicas",18,75,Ag Ia
+fin,"Interpretar precios, rentabilidad y riesgo, y valorar o comparar títulos",13,75,Ag
+fin,"Seguir noticias y datos de economía, sectores y empresas, y elaborar previsiones",11,95,Ag
+fin,Recomendar inversiones y su momento a empresas o clientes,6,50,Ag
+fin,Preparar presentaciones y material para operaciones de financiación o compraventa,6,75,Ag
+fin,"Reunirse con clientes, abogados, contables y banqueros, y mantener la relación",6,25,Ag Ia
+inv,"Hacer ensayos y análisis de laboratorio con cromatografía, espectroscopia u otras técnicas",24,75,Ci Hu Ag
+inv,"Preparar disoluciones, reactivos y muestras para los ensayos",10,75,Hu
+inv,"Recoger muestras y datos de organismos y de su entorno, e identificar especies",8,50,Hu Ia
+inv,Procesar y analizar datos con ordenador e interpretar resultados,18,82,Ag
+inv,"Redactar artículos, informes técnicos y especificaciones, y comunicar los resultados",14,75,Ia Ag
+inv,Escribir solicitudes de financiación y revisar propuestas,9,75,Ia Ag
+inv,"Desarrollar métodos, productos o ensayos nuevos y consultarlos con otros científicos",7,50,Ci
+inv,Dirigir a técnicos y estudiantes,5,25,Ag Ia
+inv,"Mantener instrumentos, comprar material y vigilar la seguridad del laboratorio",5,50,Hu Ag
+prf,"Explicar la materia en clase con exposiciones, debates, demostraciones y medios audiovisuales",30,50,Ed
+prf,Adaptar explicaciones y materiales a cada alumno y dar refuerzo a quien lo necesita,15,75,Ed
+prf,Mantener las normas y el orden en el aula y observar conducta y bienestar,9,8,Ia
+prf,"Planificar clases, fijar objetivos y preparar materiales y aula",19,75,Ed
+prf,"Preparar, poner y corregir exámenes, trabajos y deberes",15,88,Ed
+prf,"Llevar registros de alumnos, redactar informes y cumplir trámites del centro",6,95,Ag
+prf,"Reunirse con familias, otros docentes y especialistas, y orientar a alumnos",4,25,Ag Ia
+prf,Vigilar pasillos o comedor y acompañar salidas y actividades extraescolares,2,25,Hu
+med,"Preguntar por síntomas y antecedentes, y explorar al paciente en consulta",25,50,Ia Hu
+med,Anotar y mantener la historia clínica y los resultados de la exploración,18,95,Ia
+med,"Pedir e interpretar pruebas, revisar el historial y establecer el diagnóstico",16,75,Dx Ia
+med,"Recetar o administrar tratamientos, medicamentos y vacunas",13,50,Ag
+med,"Explicar resultados y tratamientos, y aconsejar sobre dieta, actividad y prevención",12,75,Ia
+med,Seguir la evolución de los pacientes y ajustar tratamientos,8,75,Ag
+med,"Derivar a especialistas y coordinar la atención con enfermería, farmacia y trabajo social",5,75,Ag
+med,Formar a residentes y preparar informes o programas de salud,3,50,Ia
+rad,"Examinar e interpretar radiografías, TAC, resonancias, ecografías y mamografías en pantalla",30,75,Dx
+rad,Redactar informes con los hallazgos y documentar los procedimientos,14,95,Dx Ia
+rad,"Revisar peticiones y antecedentes, y decidir la técnica de cada estudio",13,75,Ag
+rad,Comentar casos y resultados con otros médicos,12,33,Ia
+rad,"Hacer biopsias, colocar catéteres y otros procedimientos guiados por imagen, y tratar complicaciones",11,42,Cq
+rad,"Informar a pacientes sobre pruebas, riesgos, alternativas y resultados",4,50,Ia
+rad,Dar indicaciones al personal técnico y vigilar calidad de imagen y protección radiológica,9,58,Dx Ag
+rad,"Formarse, enseñar y participar en mejora de calidad",7,33,Ia
+cir,"Operar al paciente con instrumental quirúrgico, siguiendo técnicas establecidas",22,58,Cq
+cir,"Comprobar instrumental, equipos y esterilidad del quirófano antes de operar",4,75,Hu
+cir,"Explorar al paciente, revisar antecedentes y pruebas, y decidir si operar y cómo",16,50,Dx Ia
+cir,"Pautar cuidados y medicación antes y después de operar, y visitar a los operados",12,50,Ag
+cir,Preparar historias clínicas y documentar los casos,20,95,Ia
+cir,Consultar casos con otros médicos y derivar pacientes,8,50,Ag
+cir,"Dirigir y coordinar a enfermería, ayudantes y residentes",6,25,Ag
+cir,"Planificar quirófanos, horarios y material",5,95,Ag
+cir,Investigar y ensayar técnicas quirúrgicas,7,42,Ci Cq
+enf,"Registrar constantes, datos clínicos e informes de cada paciente",28,95,Ag Ia
+enf,"Preparar y administrar medicación, y vigilar reacciones y efectos secundarios",16,50,Hu Ag
+enf,"Atender y curar a los pacientes, y vigilar su dieta y actividad",17,50,Hu Ia
+enf,"Observar síntomas y cambios de estado, y comunicarlos",8,75,Eb Ag Dx
+enf,"Coordinar el plan de cuidados con médicos y resto del equipo, y ajustarlo",13,50,Ag
+enf,"Preparar a pacientes y ayudar en exploraciones, pruebas y tratamientos",6,50,Hu
+enf,"Preparar habitaciones, material estéril y equipos, y reponer existencias",5,75,Hu
+enf,Explicar cuidados y prevención a pacientes y familias,4,75,Ia
+enf,Supervisar a auxiliares y formar a personal o estudiantes,3,25,Ia Ag
+cui,"Lavar, vestir, asear y acompañar al baño a personas dependientes",26,50,Hu
+cui,"Levantar, girar y trasladar a la persona entre cama, silla o camilla",15,75,Hu
+cui,Preparar o servir comidas y ayudar a comer y beber,15,58,Hu
+cui,"Hacer camas, limpiar, lavar ropa, cocinar o comprar",16,75,Hu
+cui,"Conversar, dar apoyo emocional y ayudar a comunicarse",10,33,Ia
+cui,"Recordar la medicación, tomar constantes y observar síntomas",7,82,Eb Ia
+cui,"Anotar cuidados y cambios, y comunicarlos a enfermería, supervisores o familia",6,95,Ia
+cui,"Acompañar a caminar o hacer ejercicios, y llevar a citas y salidas",5,50,Hu
+psi,"Hacer sesiones de terapia u orientación con personas, familias o grupos",38,50,Ia
+psi,"Entrevistar al paciente, recoger antecedentes y valorar riesgo de daño propio o ajeno",11,50,Ia
+psi,Aplicar e interpretar pruebas psicológicas y formular el diagnóstico,9,75,Ia
+psi,"Diseñar el plan de tratamiento, evaluar su efecto y ajustarlo",8,50,Ia
+psi,"Redactar notas de sesión, informes y otra documentación del paciente",18,95,Ia
+psi,Consultar casos con otros profesionales y derivar a especialistas o servicios,5,50,Ag
+psi,"Supervisar y formar a residentes, becarios u otros terapeutas",6,25,Ia Ed
+psi,Leer investigación reciente y dar charlas o programas de prevención,5,58,Ia
+far,"Revisar recetas: exactitud, idoneidad, dosis e interacciones",20,95,Ag Ia
+far,"Preparar y dispensar medicamentos, o supervisar a quien lo hace",20,75,Hu Ag
+far,"Explicar a pacientes uso, efectos secundarios, interacciones y conservación de los medicamentos",15,75,Ia
+far,"Aconsejar sobre productos, seguimiento de enfermedades crónicas y uso de aparatos de medida",8,75,Ia
+far,"Pedir, recibir y almacenar medicamentos y productos",11,75,Ag Hu
+far,Llevar registros de la farmacia y de sustancias controladas,8,95,Ag
+far,"Dirigir al personal y la gestión de la farmacia, y mantener sus procedimientos",10,33,Ag
+far,Tratar con médicos el tratamiento de pacientes y derivar cuando procede,4,50,Ag
+far,Resolver con aseguradoras problemas de facturación,4,82,Ag
+rep,Conducir un coche o furgoneta para llevar pasajeros o paquetes a su destino,52,95,Va
+rep,Cargar y descargar la furgoneta y entregar los paquetes,16,75,Hu Va
+rep,"Recoger pasajeros, ayudarles a subir y bajar con su equipaje e informarles",9,50,Hu Va
+rep,Consultar mapas e indicaciones para seguir la ruta,5,95,Va Ag
+rep,"Calcular y cobrar tarifas o entregas, dar recibos y liquidar el dinero",5,95,Ag
+rep,"Cotejar la carga con los documentos y anotar viajes, entregas e incidencias",5,88,Ag
+rep,"Hablar con la central sobre servicios, retrasos o averías",3,95,Ag
+rep,"Revisar, repostar, limpiar y mantener el vehículo",5,75,Hu
+cam,Conducir camiones pesados o articulados por carretera para entregar mercancía,55,95,Va
+cam,"Cargar y descargar, o ayudar a hacerlo, incluida la espera en el muelle",18,75,Hu
+cam,Maniobrar en muelles y enganchar o desenganchar remolques,6,75,Va Hu
+cam,"Sujetar la carga con cinchas, cadenas o lonas y comprobar que va segura",6,75,Hu
+cam,"Revisar documentos de carga, recoger firmas y anotar horas de servicio",5,95,Ag
+cam,"Revisar el camión, repostar líquidos, lavarlo y hacer reparaciones de emergencia",5,50,Hu
+cam,"Consultar rutas, ajustarlas y comunicarse por teléfono, radio o GPS",5,95,Ag
+pil,"Vigilar en crucero motores, combustible, sistemas e indicadores del panel",30,95,Ag
+pil,Guiar el avión por la ruta con piloto automático y ordenador de gestión de vuelo,17,95,Ag
+pil,"Pilotar despegue, aproximación y aterrizaje con mandos e instrumentos, también con mala visibilidad",13,75,Ag
+pil,"Inspeccionar el avión con listas de comprobación y verificar carga, combustible y centrado",12,50,Hu Ag
+pil,"Estudiar meteorología, elegir ruta, altitud y velocidad y presentar el plan de vuelo",10,95,Ag
+pil,Hablar por radio con control aéreo y coordinarse con el personal de tierra,8,75,Ag Ia
+pil,"Dar instrucciones a la tripulación, dirigirla en vuelo e informar a los pasajeros",5,33,Ia Ag
+pil,"Registrar horas, distancias, consumo e incidencias del vuelo",3,95,Ag
+pil,"Responder a emergencias, averías y desvíos cambiando ruta, carga u horario",2,50,Ag Agi
+caj,"Pasar productos por el escáner, pesar los de venta a granel y calcular el total",33,88,Hu Eb
+caj,"Cobrar en efectivo, tarjeta o vale y entregar cambio y recibo",23,95,Ag
+caj,"Saludar a los clientes, responder dudas e indicar dónde están los productos",12,82,Ia
+caj,"Embolsar, empaquetar o envolver las compras",8,82,Hu
+caj,"Limpiar la zona de caja, reponer estantes cercanos y recolocar artículos devueltos",10,75,Hu
+caj,"Tramitar devoluciones, cambios, reembolsos y quejas",6,75,Ag
+caj,Contar el efectivo al abrir y cerrar y cuadrarlo con las ventas,5,88,Ag Hu
+caj,Atender el teléfono y pedir ayuda a otros compañeros por megafonía,3,95,Ag Ia
+dep,"Recibir a los clientes, averiguar qué necesitan y recomendar artículos",23,67,Ia
+dep,"Colocar, doblar, etiquetar y exponer la mercancía en la tienda",23,75,Hu
+dep,"Buscar tallas o modelos en el almacén, en otras tiendas o por encargo",13,75,Hu Ag
+dep,"Calcular el importe, cobrar, emitir el recibo y embolsar",14,88,Hu Ag
+dep,Explicar uso y cuidado de los productos y ayudar a probarlos,9,50,Ia Hu
+dep,Tramitar cambios y devoluciones,5,75,Ag
+dep,Contar existencias y solicitar reposición,5,88,Ag Hu
+dep,Limpiar estantes y mostradores y vigilar posibles hurtos,5,75,Hu Eb
+dep,"Abrir y cerrar caja, cuadrarla y registrar las ventas",3,95,Ag
+alm,Leer pedidos en papel o pantalla y recoger los artículos de las estanterías,35,95,Hu
+alm,"Descargar y cargar mercancía entre muelles, vehículos y almacén, a mano o con equipo",18,75,Hu
+alm,Colocar la mercancía recibida en estanterías y ubicaciones asignadas,13,95,Hu
+alm,"Embalar pedidos, protegerlos para el transporte y etiquetar los bultos",13,88,Hu
+alm,Recibir y contar mercancía y cotejarla con facturas o albaranes,7,88,Hu Ag
+alm,Manejar carretillas elevadoras y otros equipos de manutención,6,95,Va Hu
+alm,"Hacer inventario, registrar movimientos y avisar de lo que falta",4,95,Ag Hu
+alm,"Revisar daños y apartar, devolver o desechar artículos defectuosos",2,75,Hu
+alm,"Limpiar y ordenar pasillos, equipos y zonas de almacenaje",2,82,Hu
+ope,Montar o procesar piezas repitiendo la operación asignada y rotar entre puestos,33,88,Fo Hu
+ope,"Cargar y descargar piezas de máquinas, cintas y vehículos",17,95,Fo Hu
+ope,"Poner en marcha máquinas, vigilar su funcionamiento y avisar de fallos",15,95,Fo
+ope,Inspeccionar y medir productos para comprobar que cumplen la especificación,10,95,Fo Eb
+ope,"Clasificar, marcar, contar y embalar productos terminados",9,95,Fo Hu
+ope,"Llevar materiales, herramientas y productos entre almacén y puestos",6,95,Fo Hu
+ope,"Limpiar, engrasar y hacer pequeñas reparaciones en máquinas y zona de trabajo",6,67,Hu Fo
+ope,Leer órdenes de trabajo y planos y anotar datos de producción,4,95,Ag
+alb,"Extender mortero y colocar ladrillos o bloques por hiladas, con anclajes si hacen falta",30,75,Hu
+alb,"Cargar, descargar y repartir materiales y herramientas por la obra",15,75,Hu
+alb,"Medir, marcar guías y comprobar plomo, nivel y alineación",11,75,Hu
+alb,"Retirar mortero sobrante, repasar juntas y alisar hormigón u otros acabados",12,58,Hu
+alb,Amasar mortero u hormigón y verterlo o repartirlo,9,75,Hu
+alb,"Cortar ladrillos, bloques o piezas con paleta, martillo o sierra",7,75,Hu
+alb,"Montar y desmontar andamios, encofrados y apuntalamientos; cavar y rellenar zanjas",8,50,Hu
+alb,Demoler o quitar fábrica dañada y limpiar escombros,5,50,Hu
+alb,"Leer planos y calcular hiladas, ángulos y materiales",3,95,Ia Ag
+ele,"Diagnosticar averías eléctricas o fugas con medidores, manómetros e inspección visual",18,50,Hu Ia
+ele,"Reparar o sustituir cables, mecanismos, grifos, válvulas y tuberías; desatascar desagües",24,50,Hu
+ele,"Tender canalizaciones y cables y conectarlos a cuadros, cajas y equipos",15,50,Hu
+ele,"Cortar, doblar, unir y fijar tuberías y montar sanitarios o aparatos",15,50,Hu
+ele,Abrir huecos en paredes y suelos y trabajar en escaleras o espacios estrechos,7,50,Hu
+ele,Probar la instalación terminada y comprobar que cumple normas de seguridad,7,67,Hu
+ele,Leer planos y planificar el recorrido de cables o tuberías,5,75,Ag
+ele,"Calcular presupuestos, pedir material y llevar registros",6,95,Ag
+ele,Dirigir ayudantes y advertir de instalaciones peligrosas,3,25,Ag Ia
+mec,"Hacer mantenimiento periódico: cambiar aceite, filtros, bujías y baterías",21,75,Hu
+mec,"Desmontar, reparar o sustituir piezas de motor, transmisión, embrague y escape",23,50,Hu
+mec,"Reparar frenos, dirección y suspensión y alinear ruedas",17,50,Hu
+mec,Localizar averías con equipos electrónicos de diagnosis y pruebas en carretera,12,67,Ag Hu
+mec,"Reparar sistemas eléctricos, electrónicos, climatización y elevalunas",9,50,Hu
+mec,Inspeccionar el vehículo con una lista de puntos y anotar los daños,7,75,Hu
+mec,Probar y ajustar lo reparado según las especificaciones del fabricante,4,67,Hu
+mec,"Hablar con clientes, revisar órdenes de trabajo y estimar costes",5,75,Ag
+mec,Limpiar y ordenar el puesto de trabajo,2,82,Hu
+agr,"Preparar el suelo, sembrar y abonar con tractor y aperos",19,95,Ar
+agr,Cosechar a mano o con máquina,17,75,Ar Hu
+agr,"Plantar, podar, escardar y trasplantar cultivos con herramientas manuales",15,75,Hu
+agr,"Montar, manejar y regular los sistemas de riego",9,75,Ar
+agr,"Recorrer cultivos para detectar plagas, enfermedades y madurez y aplicar tratamientos",12,75,Ar
+agr,"Reparar y mantener maquinaria, vallas, edificios e instalaciones",10,50,Hu
+agr,"Clasificar, almacenar, cargar y transportar la cosecha",7,75,Hu Va
+agr,"Decidir cultivos y calendario según suelo, tiempo, mercado y presupuesto",4,75,Ag
+agr,"Llevar cuentas y registros, comprar insumos, negociar ventas y dirigir temporeros",7,58,Ag
+gan,Mezclar y repartir pienso y agua y comprobar que no falten,27,95,Ar Hu
+gan,"Limpiar y desinfectar establos, corrales y equipos",18,75,Hu
+gan,"Mover, reunir y agrupar animales entre pastos, corrales, básculas y camiones",14,50,Hu
+gan,"Observar a los animales para detectar enfermedad, heridas o cambios de peso",11,75,Eb Ia Ar
+gan,"Reparar vallas, corrales, edificios y maquinaria",11,50,Hu
+gan,"Administrar medicinas, vacunas y antiparasitarios o avisar al veterinario",5,50,Hu
+gan,"Atender la reproducción: montas, inseminación y partos",5,25,Hu
+gan,"Marcar, esquilar, castrar y asear animales",4,50,Hu
+gan,"Registrar crecimiento, producción y costes, pedir pienso y negociar ventas",5,75,Ag
+coc,"Lavar, pelar y cortar verduras, carnes y pescados",23,82,Hu
+coc,"Cocinar en plancha, horno, freidora o fuego, removiendo y regulando la temperatura",30,75,Hu
+coc,"Pesar, mezclar y sazonar ingredientes según receta o criterio propio",10,75,Hu
+coc,"Probar, oler o pinchar la comida para comprobar el punto",4,42,Hu Eb
+coc,"Repartir raciones, decorar y sacar los platos a sala",13,75,Hu
+coc,"Limpiar e inspeccionar superficies, equipos y zonas de servicio",11,75,Hu
+coc,"Revisar la calidad de ingredientes, rotar existencias y pedir suministros",4,75,Hu Ag
+coc,"Coordinar al personal de cocina, planificar menús y fijar precios",5,50,Ag
+mar,Llevar comida y bebida de cocina o barra a las mesas,25,88,Hu
+mar,Tomar nota de los pedidos y transmitirlos a cocina,14,95,Ia
+mar,Retirar platos y vasos y limpiar mesas,17,88,Hu
+mar,"Montar mesas, reponer servilletas y condimentos y preparar la sala",12,82,Hu
+mar,"Presentar la carta, explicar platos y recomendar comida o vino",8,75,Ia
+mar,Preparar la cuenta y cobrar,7,95,Ag
+mar,"Preparar cafés, bebidas, ensaladas o postres sencillos",7,82,Hu
+mar,"Recibir y sentar clientes, comprobar su satisfacción y resolver problemas",6,50,Hu Ia
+mar,"Barrer, fregar y revisar los aseos",4,75,Hu
+lim,"Barrer, aspirar, fregar y abrillantar suelos y alfombras a mano o con máquina",28,95,Hu
+lim,"Limpiar y desinfectar aseos y reponer papel, jabón y toallas",22,75,Hu
+lim,"Quitar el polvo de muebles, equipos y superficies",17,75,Hu
+lim,Vaciar papeleras y llevar residuos al punto de recogida,10,95,Hu
+lim,"Limpiar ventanas, cristales, espejos y paredes",9,75,Hu
+lim,"Lavar, planchar y cambiar ropa de cama o toallas y ordenar habitaciones",4,75,Hu
+lim,"Preparar productos y carros, transportarlos y pedir material",5,82,Hu Ag
+lim,Mover mobiliario y equipos para limpiar o preparar salas,3,75,Hu
+lim,"Cerrar puertas y avisar de averías, daños u objetos encontrados",2,82,Hu
+vig,Observar pantallas y sistemas de seguridad y comprobar que nadie los manipula,30,95,Eb Ia Ag
+vig,"Hacer rondas y revisar puertas, ventanas y accesos",23,82,Hu
+vig,Controlar y registrar entradas y salidas de personas,17,95,Id
+vig,Permanecer entre visitantes o empleados para mantener el orden,9,33,Hu
+vig,Redactar partes diarios y de incidentes,7,95,Ia
+vig,Pasar a personas y objetos por detectores en accesos restringidos,4,75,Hu Eb
+vig,"Acudir a alarmas, dar primeros auxilios y avisar a policía o emergencias",3,50,Hu Ag
+vig,"Advertir, expulsar o retener a quien incumple las normas",2,25,Hu
+vig,"Abrir y cerrar edificios, atender llamadas y acompañar a personas",5,75,Hu Ag
+min,Manejar la máquina que arranca mineral y lo carga en vagones o cintas,33,82,Wm Eb Va
+min,Llevar la máquina al frente y recolocarla para nuevos cortes o barrenos,14,75,Wm Eb Va
+min,Revisar techo y paredes y colocar soportes o entibaciones contra derrumbes,15,50,Hu
+min,Poner en marcha y regular cintas transportadoras y limpiarlas,9,75,Fo Hu
+min,Colgar tubos y cortinas de ventilación,7,58,Hu
+min,Medir metano y comprobar que el aire es respirable,4,95,Eb
+min,Vigilar ruidos y movimientos de la máquina para detectar atascos o fallos,5,95,Eb
+min,"Engrasar, ajustar y reparar máquinas y cambiar dientes de corte",9,50,Hu
+min,"Determinar situación, límites y profundidad de cortes y barrenos",4,75,Ag
+pet,Vigilar manómetros y accionar mandos que regulan giro y presión de perforación,20,88,Ag
+pet,"Unir, subir y bajar tramos de tubería con llaves mecánicas y cabrestante",20,75,Fo Hu
+pet,"Mantener, engrasar y reparar bombas, motores y maquinaria del pozo",19,50,Hu
+pet,"Mover tubos y cargas con grúas, cabrestantes o a mano",12,75,Hu
+pet,Preparar lodo de perforación y controlar las bombas que lo hacen circular,7,75,Fo Hu Ag
+pet,"Recorrer y tender conducciones, buscar fugas y repararlas",7,50,Hu
+pet,"Revestir, taponar o regular pozos y recuperar piezas atascadas",5,50,Hu Ag Fo
+pet,"Registrar metros, estratos, muestras y materiales y cambiar la broca según el terreno",5,75,Ag Hu
+pet,Dirigir y formar a la cuadrilla y revisar equipos de seguridad,5,25,Ag Ia
+mus,"Practicar en solitario: instrumento, voz, partituras o memorización de guiones",27,0,
+mus,"Ensayar en grupo con músicos, actores o directores",18,8,Ia
+mus,Actuar en directo ante público en conciertos o teatro,13,0,
+mus,"Grabar música, escenas o locuciones en estudio o rodaje",9,67,Ia
+mus,"Presentarse a audiciones, grabar pruebas y negociar contratos con agentes",10,25,Ag
+mus,Dar clases de música o de un instrumento,8,50,Ed
+mus,Estudiar obras y personajes y decidir la interpretación,6,33,Ia
+mus,"Componer, arreglar, adaptar o escribir material propio",5,75,Ia
+mus,Promocionar el trabajo con entrevistas y otras actividades,4,42,Ag Ia
+pel,"Cortar y dar forma al cabello con tijera, navaja o máquina",29,50,Hu
+pel,"Aplicar tintes, decoloraciones, permanentes o alisados",20,50,Hu
+pel,"Lavar, acondicionar, secar y masajear el cuero cabelludo",13,75,Hu
+pel,"Peinar, rizar y fijar el cabello",12,50,Hu
+pel,"Escuchar al cliente, analizar cabello y rasgos y proponer estilo o tratamiento",8,58,Ia
+pel,"Arreglar barba, bigote, cejas y vello facial",5,50,Hu
+pel,Limpiar el puesto y desinfectar las herramientas,7,82,Hu
+pel,"Dar citas, actualizar fichas de clientes y cobrar",4,95,Ag
+pel,Vender productos y reponer suministros,2,75,Ag Hu
+jue,"Leer escritos, expedientes e informes para fijar hechos y cuestiones",22,75,Ia
+jue,"Presidir vistas, escuchar a partes y testigos y ordenar el procedimiento",17,25,Ia
+jue,Investigar normas y precedentes aplicables al caso,10,95,Ag
+jue,"Redactar sentencias, autos y resoluciones motivadas",15,75,Ia
+jue,"Decidir sobre pruebas, medidas cautelares, condenas, indemnizaciones o custodias",7,25,Ia
+jue,"Reunirse con cargos, grupos y ciudadanos para negociar acuerdos y recoger peticiones",11,25,Ag Ia
+jue,"Elaborar, revisar y aprobar normas, presupuestos y programas públicos",8,50,Ag
+jue,"Dirigir personal y departamentos, nombrar responsables y supervisar resultados",6,25,Ag
+jue,"Explicar decisiones y políticas en discursos, actos y medios",4,33,Ia

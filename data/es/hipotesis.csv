@@ -1,0 +1,7 @@
+id,afirmacion,regla,resultado,aprobada
+H1,Los intervalos son honestos,"El intervalo del 95 % contiene el resultado real en al menos 138 de 149 casos, y en al menos 93 de los 99 que llegaron",147 de 149; 98 de 99,1
+H2,El modelo mejora una regla simple,"Su índice de Brier a 30 años es menor que el de repetir la frecuencia conocida, y el intervalo de confianza del 95 % de la diferencia excluye el cero","Diferencia -0,012 (IC 95 %: -0,028 a 0,004)",0
+H3,Distingue lo que llega de lo que no,"Área bajo la curva de al menos 0,70, con el límite inferior de su intervalo de confianza por encima de 0,50","0,57 (IC 95 %: 0,48 a 0,66)",0
+H4,Los plazos cambian por sector,Las curvas por sector predicen mejor que una común en los 40 casos de ajuste,"Mejora 0,42, con error típico 0,81. Cumple la regla, pero puede ser casualidad",1
+H5,Reproduce el presente,"Desde 1850, 1900, 1950, 1980 y 2000, el intervalo del 95 % contiene el número real en uso en 2026",5 de 5,1
+H6,El modelo de oficios mide algo real,"Correlación de Spearman de al menos 0,50 con el índice de exposición de la OIT","0,58 (IC 95 %: 0,30 a 0,78)",1

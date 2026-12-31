@@ -1,0 +1,50 @@
+id,nombre,tecnologias,p_2035,p_2050,p_2100,descripcion,por_que
+coa,Coordinador de agentes,Ag Ia,99,99,99,Reparte encargos entre programas autónomos y responde del resultado.,Alguien tiene que decidir qué se quiere y responder si sale mal.
+aud,Auditor de decisiones automáticas,Id Ag Tw,19,39,70,Revisa por qué un sistema dijo que no y si fue justo.,Un sistema no puede ser juez de sí mismo.
+ali,Inspector de IA avanzada,Al Agi Asi,13,40,80,Comprueba qué persigue un sistema antes de dejarle decidir.,Es la última comprobación antes de darle poder a algo más listo que nosotros.
+cur,Curador de descubrimientos,Ci Mt,17,37,67,Separa lo importante entre miles de hallazgos y lo hace entendible.,Sobran respuestas; falta quien sepa cuáles importan.
+mun,Creador de mundos simulados,Wm Xr,21,44,73,"Construye entornos para entrenar robots, enseñar o entretener.",Imaginar lo que puede salir mal requiere haber vivido.
+def,Defensor de mentes digitales,Cd Ce,11,23,37,Representa los intereses de sistemas a los que la ley los reconozca.,"Son decisiones morales, y toca tomarlas a una sociedad."
+tce,Técnico de centros de cómputo,Ac Ch Ft,99,99,99,Mantiene en marcha la infraestructura de la IA.,Las averías físicas no se arreglan desde la nube.
+loc,Instalador de IA local,Eb Nm,23,46,76,Monta y protege la IA que funciona dentro de casas y negocios.,Cada negocio es distinto y necesita a alguien de confianza.
+cua,Programador cuántico,Qc Qi,17,37,66,Traduce problemas de química o logística a un ordenador cuántico.,Saber qué preguntarle es más difícil que ejecutarlo.
+arc,Archivero de ADN,Dn,16,33,54,Conserva y recupera la memoria escrita en moléculas.,Alguien decide qué merece recordarse.
+fri,Técnico de cómputo eficiente,Rv Su,13,28,52,Mantiene circuitos que trabajan casi sin perder energía.,Son equipos carísimos y delicados que hay que cuidar a mano.
+cul,Cultivador de tejidos de prueba,Bc Cv,20,41,70,Prepara células y neuronas para ensayar sin animales.,Lo vivo no sigue un manual: hay que saber mirarlo.
+pre,Preparador de salud preventiva,Gl Mo,99,99,99,Acompaña a personas sanas para que sigan estándolo.,Cambiar hábitos depende más de la confianza que de los datos.
+exp,Intérprete de diagnósticos,Dx Mo,20,42,72,Explica a cada persona qué significa una probabilidad.,Un número sin nadie al lado asusta o se ignora.
+gen,Consejero genético,Cr Vc,20,41,71,Ayuda a decidir ante un tratamiento hecho a medida.,Es una decisión irreversible y muy personal.
+mol,Diseñador de moléculas,Fa Pr,20,42,73,Define qué debe hacer un fármaco y elige entre candidatos.,Hay que elegir qué riesgo se acepta y para quién.
+org,Técnico de órganos,Xe Bo,20,42,70,"Fabrica, vigila y transporta órganos.","Una vida depende de cada paso, y alguien responde."
+vid,Planificador de vidas largas,Rp Nd,16,38,87,"Ayuda a reorganizar trabajo, dinero y familia a lo largo de un siglo.",Nadie ha vivido antes una vida tan larga: falta experiencia y sobra vértigo.
+rom,Piloto de robots médicos,Nr Cq Ej,17,36,64,Supervisa máquinas que trabajan dentro del cuerpo.,"Dentro de un cuerpo, lo inesperado es lo normal."
+neo,Especialista en útero artificial,Ec,11,24,49,Cuida a prematuros extremos y a sus familias.,"Cuida a un bebé y, a la vez, a unos padres asustados."
+ner,Entrenador de interfaces cerebrales,Ic,17,36,67,Enseña a una persona y a su implante a entenderse.,"Cada cerebro es distinto, y aprender cansa."
+fer,Maestro de fermentación,Bf Ca,14,30,60,Produce alimentos y materiales en tanques.,El paladar sigue siendo humano.
+cod,Escritor de genomas,Gs,17,37,66,"Diseña microbios y cultivos, y garantiza que son seguros.",Lo que puede hacer daño exige alguien que diga que no.
+sol,Instalador solar y de baterías,So Ba,99,99,99,"Electrifica casas, comercios y pueblos.",Ningún tejado es igual a otro.
+ene,Gestor de energía de barrio,Rd Ve,99,99,99,"Equilibra tejados, coches y baterías entre vecinos.",La parte difícil no es técnica: es ponerse de acuerdo.
+cal,Perforador geotérmico,Ge,12,28,56,Busca calor donde antes se buscaba petróleo.,"El subsuelo da sorpresas, y los vecinos quieren hablar con alguien."
+nuc,Técnico de reactores modulares,Nu Np,10,24,51,Opera y revisa reactores fabricados en serie.,La ley y el sentido común exigen personas al mando.
+hid,Operador de industria limpia,Hh Cz,12,27,55,Lleva hornos de acero y cemento sin humo.,Un horno mal manejado cuesta millones y vidas.
+fus,Técnico de plasma,Fu,13,28,55,Mantiene una central de fusión.,Es una tecnología nueva y cada parada enseña algo.
+orb,Montador orbital,Fe Do Se,15,34,61,Dirige robots que construyen fuera de la Tierra.,El retraso y los imprevistos piden criterio.
+luz,Residente lunar o marciano,Lu Ms,6,50,85,Mantiene vivo un lugar donde nada lo está.,Allí no hay a quién llamar.
+esp,Minero espacial a distancia,Mi,10,21,37,Extrae agua y metal a millones de kilómetros.,Cada asteroide es distinto y no se puede volver a por otra oportunidad.
+tor,Controlador de tráfico orbital,Ls Sa Ob,99,99,99,Evita choques y vende lo que se ve desde arriba.,Hay que poner de acuerdo a empresas y países que no se fían.
+imp,Fabricante a medida,Ad Mm,99,99,99,Hace piezas únicas al lado de quien las usa.,Entender qué necesita alguien no es lo mismo que copiar una pieza.
+mat,Probador de materiales,Di Gf Pg,23,47,76,Averigua si lo que propone la IA aguanta en el mundo real.,La realidad es la que tiene la última palabra.
+ato,Programador de materia,Af,10,22,41,Diseña objetos átomo a átomo.,Decide para qué sirve algo que nadie ha hecho antes.
+rob,Mecánico de robots,Hu Fo,15,33,63,"Repara, ajusta y enseña a máquinas que trabajan entre personas.",Las casas y los talleres son impredecibles.
+flo,Supervisor de flotas autónomas,Va Dr Ev,18,38,69,Vigila cientos de vehículos y ayuda cuando uno duda.,"Lo raro ocurre cada día, y alguien tiene que decidir."
+avi,Técnico de aviación limpia,Av Ss,13,29,58,Mantiene aviones eléctricos y de combustible sostenible.,Nadie quiere volar en algo que no haya firmado una persona.
+tub,Operador de tubo de vacío,Ml,5,11,19,Controla cápsulas a más de mil kilómetros por hora.,"Si algo falla ahí dentro, los pasajeros necesitan a alguien al otro lado."
+agr2,Agrónomo de datos,Ar Cg Fn,99,99,99,"Decide semilla, agua y microbios con datos de cada parcela.",Los datos no se aplican solos: hay que ganarse la confianza.
+agu,Gestor de agua reciclada,De,99,99,99,Garantiza el agua de una ciudad sin mirar al cielo.,Un error llega a todos los grifos.
+urb,Minero urbano,Rc,15,33,64,"Recupera litio, cobre y tierras raras de lo que tiramos.",Cada aparato llega roto de una manera distinta.
+res,Restaurador de ecosistemas,Dz Ct,14,29,54,"Devuelve vida a ríos, montes y costas.","La naturaleza se recupera despacio, y alguien tiene que estar allí."
+neg,Negociador del clima,Gi,2,14,47,Pone de acuerdo a países sobre la temperatura del mundo.,No hay respuesta técnica a quién debe ceder.
+cib,Cazador de ataques de IA,Cb Pq,99,99,99,Defiende empresas y hospitales de atacantes automáticos.,Detrás de cada ataque hay alguien con una intención.
+din,Diseñador de reglas de pago,Tk Mq,20,41,71,Decide qué puede comprar una máquina y con qué límites.,"Una regla de gasto es, en el fondo, una decisión sobre prioridades."
+tut,Mentor de aprendizaje,Ed,13,30,60,Acompaña a quien aprende con IA para que piense y no copie.,"Aprender cuesta, y hace falta alguien por quien merezca la pena."
+anf,Anfitrión de comunidad,Agi Hu,13,40,80,"Crea lugares, encuentros y cuidados cuando sobra tiempo y falta compañía.",La compañía no se puede fabricar en serie.
