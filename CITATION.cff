@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it. If you quote a figure, quote its range too."
+type: dataset
+title: "The periodic table of the future: study data"
+version: 1.0.0
+date-released: 2026-12-31
+authors:
+  - name: "Symbiosis"
+    website: "https://thisissymbiosis.co"
+url: "https://thisissymbiosis.co/study"
+license: CC-BY-NC-4.0
+keywords:
+  - technology forecasting
+  - technology diffusion
+  - future of work
+  - forecasting evaluation

@@ -1,0 +1,1820 @@
+{
+ "name": "periodic-table-of-the-future",
+ "title": "The periodic table of the future: study data",
+ "version": "1.0.0",
+ "created": "2026-12-31",
+ "homepage": "https://thisissymbiosis.co/study",
+ "licenses": [
+  {
+   "name": "CC-BY-NC-4.0",
+   "path": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "title": "Creative Commons Attribution-NonCommercial 4.0"
+  }
+ ],
+ "contributors": [
+  {
+   "title": "Symbiosis",
+   "role": "author"
+  }
+ ],
+ "resources": [
+  {
+   "name": "technologies",
+   "path": "data/en/technologies.csv",
+   "title": "The 90 technologies, with chances, ranges and dates",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "symbol",
+      "type": "string",
+      "description": "Short id used across all tables"
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Technology"
+     },
+     {
+      "name": "field",
+      "type": "string",
+      "description": "One of ten fields"
+     },
+     {
+      "name": "status",
+      "type": "string",
+      "description": "deployed: already in wide use, checked, not predicted. projected: dates come from the historical model. speculative: never demonstrated, so there is no historical basis and the figures are judgement"
+     },
+     {
+      "name": "origin_year",
+      "type": "integer",
+      "description": "Year the principle was first shown to work. Empty if never shown"
+     },
+     {
+      "name": "p_2035",
+      "type": "integer",
+      "description": "Chance (%) of being in wide use by 2035"
+     },
+     {
+      "name": "p_2050",
+      "type": "integer",
+      "description": "Same, by 2050"
+     },
+     {
+      "name": "p_2075",
+      "type": "integer",
+      "description": "Same, by 2075"
+     },
+     {
+      "name": "p_2100",
+      "type": "integer",
+      "description": "Same, by 2100"
+     },
+     {
+      "name": "year_low_80",
+      "type": "integer",
+      "description": "If it arrives: start of the 80% range"
+     },
+     {
+      "name": "year_high_80",
+      "type": "integer",
+      "description": "End of the 80% range"
+     },
+     {
+      "name": "year_low_95",
+      "type": "integer",
+      "description": "Start of the 95% range. Projected only"
+     },
+     {
+      "name": "year_high_95",
+      "type": "integer",
+      "description": "End of the 95% range. Projected only"
+     },
+     {
+      "name": "technical_readiness",
+      "type": "integer",
+      "description": "1 to 9. A judgement based on the articles"
+     },
+     {
+      "name": "market_usd_bn",
+      "type": "number",
+      "description": "Market size, billions of US dollars"
+     },
+     {
+      "name": "market_year",
+      "type": "integer",
+      "description": "Year of that figure"
+     },
+     {
+      "name": "market_scope",
+      "type": "string",
+      "description": "What the figure covers"
+     },
+     {
+      "name": "market_confidence",
+      "type": "string",
+      "description": "high, medium or low"
+     },
+     {
+      "name": "depends_on",
+      "type": "string",
+      "description": "Symbols it relies on"
+     },
+     {
+      "name": "description",
+      "type": "string",
+      "description": "What it is"
+     },
+     {
+      "name": "today",
+      "type": "string",
+      "description": "Where it stands"
+     },
+     {
+      "name": "barrier",
+      "type": "string",
+      "description": "What holds it back"
+     },
+     {
+      "name": "early_signal",
+      "type": "string",
+      "description": "What would show it is coming sooner"
+     }
+    ]
+   }
+  },
+  {
+   "name": "articles",
+   "path": "data/en/articles.csv",
+   "title": "The scientific articles behind each technology",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "technology",
+      "type": "string",
+      "description": "Symbol"
+     },
+     {
+      "name": "role",
+      "type": "string",
+      "description": "What the article is used for"
+     },
+     {
+      "name": "title",
+      "type": "string",
+      "description": "Title"
+     },
+     {
+      "name": "authors",
+      "type": "string",
+      "description": "Authors"
+     },
+     {
+      "name": "year",
+      "type": "integer",
+      "description": "Year"
+     },
+     {
+      "name": "journal",
+      "type": "string",
+      "description": "Journal or repository"
+     },
+     {
+      "name": "doi",
+      "type": "string",
+      "description": "DOI"
+     },
+     {
+      "name": "arxiv",
+      "type": "string",
+      "description": "arXiv id"
+     },
+     {
+      "name": "url",
+      "type": "string",
+      "description": "Link, if there is no DOI"
+     },
+     {
+      "name": "read",
+      "type": "string",
+      "description": "How much was read: full, part, abstract only, record only"
+     },
+     {
+      "name": "peer_reviewed",
+      "type": "integer",
+      "description": "1 yes, 0 no"
+     },
+     {
+      "name": "finding",
+      "type": "string",
+      "description": "What we took from it, in our words"
+     },
+     {
+      "name": "limitation",
+      "type": "string",
+      "description": "Its main limit"
+     },
+     {
+      "name": "published_correction",
+      "type": "string",
+      "description": "Correction issued by the journal, if any"
+     }
+    ]
+   }
+  },
+  {
+   "name": "other-sources",
+   "path": "data/en/other_sources.csv",
+   "title": "News, reports and official pages",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "used_in",
+      "type": "string",
+      "description": "technology, factor or field"
+     },
+     {
+      "name": "id",
+      "type": "string",
+      "description": "Symbol or name"
+     },
+     {
+      "name": "title",
+      "type": "string",
+      "description": "Title"
+     },
+     {
+      "name": "url",
+      "type": "string",
+      "description": "Link"
+     },
+     {
+      "name": "date",
+      "type": "string",
+      "description": "Date"
+     },
+     {
+      "name": "headline_only",
+      "type": "integer",
+      "description": "1: only the headline was seen"
+     }
+    ]
+   }
+  },
+  {
+   "name": "past-cases",
+   "path": "data/en/past_cases.csv",
+   "title": "149 technologies of the past used to test the model",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "integer",
+      "description": "Case number"
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Technology of the past"
+     },
+     {
+      "name": "field",
+      "type": "string",
+      "description": "Field"
+     },
+     {
+      "name": "origin_year",
+      "type": "integer",
+      "description": "First documented demonstration"
+     },
+     {
+      "name": "arrival_year",
+      "type": "integer",
+      "description": "Routine commercial use, at 20% or more of the peak in its main market. Empty if it has not arrived"
+     },
+     {
+      "name": "outcome",
+      "type": "string",
+      "description": "arrived, failed (no sale or development in 20 years) or pending"
+     },
+     {
+      "name": "low_95",
+      "type": "integer",
+      "description": "The model’s interval for the arrival year, if it arrives, made with what was known in the origin year"
+     },
+     {
+      "name": "low_80",
+      "type": "integer",
+      "description": "Same, 80%"
+     },
+     {
+      "name": "high_80",
+      "type": "integer",
+      "description": "Same, 80%"
+     },
+     {
+      "name": "high_95",
+      "type": "integer",
+      "description": "Same, 95%"
+     },
+     {
+      "name": "p_arrived_2026",
+      "type": "number",
+      "description": "Chance, given by the model, of having arrived by 2026 (0 to 1)"
+     },
+     {
+      "name": "inside_95",
+      "type": "integer",
+      "description": "1 if the full 95% prediction holds. It includes “after 2026 or never”"
+     },
+     {
+      "name": "inside_95_if_arrived",
+      "type": "integer",
+      "description": "1 if the real year falls inside, only for cases that arrived"
+     },
+     {
+      "name": "dating",
+      "type": "string",
+      "description": "How the dates were settled"
+     }
+    ]
+   }
+  },
+  {
+   "name": "past-case-sources",
+   "path": "data/en/past_case_sources.csv",
+   "title": "Where each past date comes from",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "case_id",
+      "type": "integer",
+      "description": "Case number"
+     },
+     {
+      "name": "title",
+      "type": "string",
+      "description": "Title"
+     },
+     {
+      "name": "url",
+      "type": "string",
+      "description": "Link"
+     }
+    ]
+   }
+  },
+  {
+   "name": "hypotheses",
+   "path": "data/en/hypotheses.csv",
+   "title": "The six hypotheses, with pass marks and results",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "description": "Hypothesis"
+     },
+     {
+      "name": "claim",
+      "type": "string",
+      "description": "What was claimed"
+     },
+     {
+      "name": "pass_rule",
+      "type": "string",
+      "description": "Pass mark, set before the test"
+     },
+     {
+      "name": "result",
+      "type": "string",
+      "description": "Result"
+     },
+     {
+      "name": "passed",
+      "type": "integer",
+      "description": "1 yes, 0 no"
+     }
+    ]
+   }
+  },
+  {
+   "name": "count-by-year",
+   "path": "data/en/count_by_year.csv",
+   "title": "How many of the 90 will be in use, 2027 to 2100",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "year",
+      "type": "integer",
+      "description": "Year"
+     },
+     {
+      "name": "low_95",
+      "type": "integer",
+      "description": "How many of the 90 are in use: lower end, 95%"
+     },
+     {
+      "name": "low_80",
+      "type": "integer",
+      "description": "Lower end, 80%"
+     },
+     {
+      "name": "central",
+      "type": "integer",
+      "description": "Central value"
+     },
+     {
+      "name": "high_80",
+      "type": "integer",
+      "description": "Upper end, 80%"
+     },
+     {
+      "name": "high_95",
+      "type": "integer",
+      "description": "Upper end, 95%"
+     }
+    ]
+   }
+  },
+  {
+   "name": "present-from-the-past",
+   "path": "data/en/present_from_the_past.csv",
+   "title": "The model placed in five past years",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "from_year",
+      "type": "integer",
+      "description": "The model only knows what was known then"
+     },
+     {
+      "name": "demonstrated",
+      "type": "integer",
+      "description": "Technologies already demonstrated"
+     },
+     {
+      "name": "in_use_2026",
+      "type": "integer",
+      "description": "Really in use in 2026"
+     },
+     {
+      "name": "low_95",
+      "type": "integer",
+      "description": "Prediction, lower end"
+     },
+     {
+      "name": "central",
+      "type": "integer",
+      "description": "Prediction, central"
+     },
+     {
+      "name": "high_95",
+      "type": "integer",
+      "description": "Prediction, upper end"
+     }
+    ]
+   }
+  },
+  {
+   "name": "scenario-general-ai-2032",
+   "path": "data/en/scenario_general_ai_2032.csv",
+   "title": "What if general AI arrived in 2032",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "symbol",
+      "type": "string",
+      "description": "Symbol"
+     },
+     {
+      "name": "year",
+      "type": "integer",
+      "description": "Year"
+     },
+     {
+      "name": "p",
+      "type": "integer",
+      "description": "Chance (%) of wide use if general AI arrived in 2032. An assumption, not a forecast"
+     }
+    ]
+   }
+  },
+  {
+   "name": "fields",
+   "path": "data/en/fields.csv",
+   "title": "The ten fields",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "field",
+      "type": "string",
+      "description": "Field"
+     },
+     {
+      "name": "today",
+      "type": "string",
+      "description": "Where it stands"
+     },
+     {
+      "name": "trend",
+      "type": "string",
+      "description": "Where it is heading"
+     },
+     {
+      "name": "risk",
+      "type": "string",
+      "description": "What could go wrong"
+     }
+    ]
+   }
+  },
+  {
+   "name": "factors",
+   "path": "data/en/factors.csv",
+   "title": "28 forces that speed up or slow down",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "symbol",
+      "type": "string",
+      "description": "Symbol"
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Factor"
+     },
+     {
+      "name": "effect",
+      "type": "string",
+      "description": "speeds up or slows down"
+     },
+     {
+      "name": "strength",
+      "type": "integer",
+      "description": "1 to 10, judgement"
+     },
+     {
+      "name": "effect_ia",
+      "type": "integer",
+      "description": "Artificial intelligence, 0 to 5, judgement"
+     },
+     {
+      "name": "effect_co",
+      "type": "integer",
+      "description": "Computing, 0 to 5, judgement"
+     },
+     {
+      "name": "effect_sa",
+      "type": "integer",
+      "description": "Medicine and longevity, 0 to 5, judgement"
+     },
+     {
+      "name": "effect_bi",
+      "type": "integer",
+      "description": "Biotech and neuro, 0 to 5, judgement"
+     },
+     {
+      "name": "effect_es",
+      "type": "integer",
+      "description": "Space, 0 to 5, judgement"
+     },
+     {
+      "name": "effect_ma",
+      "type": "integer",
+      "description": "Materials and making, 0 to 5, judgement"
+     },
+     {
+      "name": "effect_en",
+      "type": "integer",
+      "description": "Energy, 0 to 5, judgement"
+     },
+     {
+      "name": "effect_ro",
+      "type": "integer",
+      "description": "Robotics and mobility, 0 to 5, judgement"
+     },
+     {
+      "name": "effect_cl",
+      "type": "integer",
+      "description": "Climate, water and food, 0 to 5, judgement"
+     },
+     {
+      "name": "effect_di",
+      "type": "integer",
+      "description": "Digital society, 0 to 5, judgement"
+     },
+     {
+      "name": "when",
+      "type": "string",
+      "description": "When it weighs most"
+     },
+     {
+      "name": "description",
+      "type": "string",
+      "description": "What it is"
+     },
+     {
+      "name": "today",
+      "type": "string",
+      "description": "Where it stands"
+     },
+     {
+      "name": "signal",
+      "type": "string",
+      "description": "What to watch"
+     }
+    ]
+   }
+  },
+  {
+   "name": "combinations",
+   "path": "data/en/combinations.csv",
+   "title": "29 hypotheses about several technologies at once",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "description": "Id"
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Combination"
+     },
+     {
+      "name": "technologies",
+      "type": "string",
+      "description": "Symbols that must all arrive"
+     },
+     {
+      "name": "p_before_2100",
+      "type": "number",
+      "description": "Chance (%) before 2100"
+     },
+     {
+      "name": "year_low",
+      "type": "integer",
+      "description": "If it happens: start of the range"
+     },
+     {
+      "name": "year_high",
+      "type": "integer",
+      "description": "End of the range"
+     },
+     {
+      "name": "last_to_arrive",
+      "type": "string",
+      "description": "The one that sets the date"
+     },
+     {
+      "name": "hypothesis",
+      "type": "string",
+      "description": "What would happen. No source behind it"
+     },
+     {
+      "name": "implication",
+      "type": "string",
+      "description": "What it would imply"
+     }
+    ]
+   }
+  },
+  {
+   "name": "jobs",
+   "path": "data/en/jobs.csv",
+   "title": "39 jobs, 2027 to 2100",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "description": "Id"
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Job"
+     },
+     {
+      "name": "year",
+      "type": "integer",
+      "description": "Year"
+     },
+     {
+      "name": "automatable_share",
+      "type": "integer",
+      "description": "Average share (%) of its tasks a machine could do. It measures what is possible, not layoffs"
+     },
+     {
+      "name": "low_80",
+      "type": "integer",
+      "description": "Lower end, 80%"
+     },
+     {
+      "name": "high_80",
+      "type": "integer",
+      "description": "Upper end, 80%"
+     }
+    ]
+   }
+  },
+  {
+   "name": "jobs-vs-ilo",
+   "path": "data/en/jobs_vs_ilo.csv",
+   "title": "Our jobs figures next to the ILO index",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "job",
+      "type": "string",
+      "description": "Job"
+     },
+     {
+      "name": "automatable_share_2035",
+      "type": "integer",
+      "description": "Our average share (%) in 2035"
+     },
+     {
+      "name": "ilo_exposure",
+      "type": "number",
+      "description": "Exposure to generative AI, ILO Working Paper 140 (2025), 0 to 1"
+     }
+    ]
+   }
+  },
+  {
+   "name": "job-tasks",
+   "path": "data/en/job_tasks.csv",
+   "title": "The tasks of each job",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "job_id",
+      "type": "string",
+      "description": "Job id"
+     },
+     {
+      "name": "task",
+      "type": "string",
+      "description": "Task, adapted from O*NET and ESCO"
+     },
+     {
+      "name": "weight",
+      "type": "integer",
+      "description": "Share (%) of the job"
+     },
+     {
+      "name": "machine_could_do",
+      "type": "integer",
+      "description": "How much of the task (%) a machine could do if its technologies arrive. Judgement"
+     },
+     {
+      "name": "technologies",
+      "type": "string",
+      "description": "Symbols it needs"
+     }
+    ]
+   }
+  },
+  {
+   "name": "possible-new-jobs",
+   "path": "data/en/possible_new_jobs.csv",
+   "title": "49 jobs that could emerge",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "description": "Id"
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Hypothetical job"
+     },
+     {
+      "name": "technologies",
+      "type": "string",
+      "description": "Symbols it depends on"
+     },
+     {
+      "name": "p_2035",
+      "type": "integer",
+      "description": "Chance (%) that the technology is there in 2035. Not the chance that the job exists"
+     },
+     {
+      "name": "p_2050",
+      "type": "integer",
+      "description": "Same, 2050"
+     },
+     {
+      "name": "p_2100",
+      "type": "integer",
+      "description": "Same, 2100"
+     },
+     {
+      "name": "description",
+      "type": "string",
+      "description": "What it would do"
+     },
+     {
+      "name": "why",
+      "type": "string",
+      "description": "Why it could emerge"
+     }
+    ]
+   }
+  },
+  {
+   "name": "background-reading",
+   "path": "data/en/background_reading.csv",
+   "title": "Other studies and reports that were read",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "topic",
+      "type": "string",
+      "description": "Topic"
+     },
+     {
+      "name": "reference",
+      "type": "string",
+      "description": "Reference"
+     },
+     {
+      "name": "url",
+      "type": "string",
+      "description": "Link"
+     },
+     {
+      "name": "read",
+      "type": "string",
+      "description": "How much was read"
+     },
+     {
+      "name": "finding",
+      "type": "string",
+      "description": "What we took from it"
+     },
+     {
+      "name": "limitation",
+      "type": "string",
+      "description": "Its main limit"
+     }
+    ]
+   }
+  },
+  {
+   "name": "tecnologias-es",
+   "path": "data/es/tecnologias.csv",
+   "title": "Las 90 tecnologías, con opciones, márgenes y fechas",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "simbolo",
+      "type": "string",
+      "description": "Identificador corto, el mismo en todas las tablas"
+     },
+     {
+      "name": "nombre",
+      "type": "string",
+      "description": "Tecnología"
+     },
+     {
+      "name": "sector",
+      "type": "string",
+      "description": "Uno de los diez sectores"
+     },
+     {
+      "name": "estado",
+      "type": "string",
+      "description": "desplegada: ya en uso a gran escala, comprobada, no predicha. proyectada: las fechas salen del modelo histórico. especulativa: nunca demostrada, sin base histórica, las cifras son un juicio"
+     },
+     {
+      "name": "anio_origen",
+      "type": "integer",
+      "description": "Año de la primera demostración. Vacío si no la hay"
+     },
+     {
+      "name": "p_2035",
+      "type": "integer",
+      "description": "Opciones (%) de estar en uso a gran escala en 2035"
+     },
+     {
+      "name": "p_2050",
+      "type": "integer",
+      "description": "Lo mismo, en 2050"
+     },
+     {
+      "name": "p_2075",
+      "type": "integer",
+      "description": "Lo mismo, en 2075"
+     },
+     {
+      "name": "p_2100",
+      "type": "integer",
+      "description": "Lo mismo, en 2100"
+     },
+     {
+      "name": "anio_min_80",
+      "type": "integer",
+      "description": "Si llega: inicio del margen del 80 %"
+     },
+     {
+      "name": "anio_max_80",
+      "type": "integer",
+      "description": "Final del margen del 80 %"
+     },
+     {
+      "name": "anio_min_95",
+      "type": "integer",
+      "description": "Inicio del margen del 95 %. Solo proyectadas"
+     },
+     {
+      "name": "anio_max_95",
+      "type": "integer",
+      "description": "Final del margen del 95 %. Solo proyectadas"
+     },
+     {
+      "name": "madurez_tecnica",
+      "type": "integer",
+      "description": "De 1 a 9. Es un juicio basado en los artículos"
+     },
+     {
+      "name": "mercado_miles_millones_usd",
+      "type": "number",
+      "description": "Tamaño del mercado, en miles de millones de dólares"
+     },
+     {
+      "name": "mercado_anio",
+      "type": "integer",
+      "description": "Año de esa cifra"
+     },
+     {
+      "name": "mercado_que_mide",
+      "type": "string",
+      "description": "Qué abarca la cifra"
+     },
+     {
+      "name": "mercado_confianza",
+      "type": "string",
+      "description": "alta, media o baja"
+     },
+     {
+      "name": "depende_de",
+      "type": "string",
+      "description": "Símbolos de los que depende"
+     },
+     {
+      "name": "descripcion",
+      "type": "string",
+      "description": "Qué es"
+     },
+     {
+      "name": "hoy",
+      "type": "string",
+      "description": "Cómo está hoy"
+     },
+     {
+      "name": "freno",
+      "type": "string",
+      "description": "Qué la frena"
+     },
+     {
+      "name": "senal",
+      "type": "string",
+      "description": "Qué indicaría que se adelanta"
+     }
+    ]
+   }
+  },
+  {
+   "name": "articulos-es",
+   "path": "data/es/articulos.csv",
+   "title": "Los artículos científicos de cada tecnología",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "tecnologia",
+      "type": "string",
+      "description": "Símbolo"
+     },
+     {
+      "name": "papel",
+      "type": "string",
+      "description": "Para qué se usa el artículo"
+     },
+     {
+      "name": "titulo",
+      "type": "string",
+      "description": "Título"
+     },
+     {
+      "name": "autores",
+      "type": "string",
+      "description": "Autores"
+     },
+     {
+      "name": "anio",
+      "type": "integer",
+      "description": "Año"
+     },
+     {
+      "name": "revista",
+      "type": "string",
+      "description": "Revista o repositorio"
+     },
+     {
+      "name": "doi",
+      "type": "string",
+      "description": "DOI"
+     },
+     {
+      "name": "arxiv",
+      "type": "string",
+      "description": "Identificador de arXiv"
+     },
+     {
+      "name": "url",
+      "type": "string",
+      "description": "Enlace, si no hay DOI"
+     },
+     {
+      "name": "lectura",
+      "type": "string",
+      "description": "Cuánto se leyó: entero, parte, solo resumen, solo ficha"
+     },
+     {
+      "name": "revision_por_pares",
+      "type": "integer",
+      "description": "1 sí, 0 no"
+     },
+     {
+      "name": "hallazgo",
+      "type": "string",
+      "description": "Qué tomamos de él, con nuestras palabras"
+     },
+     {
+      "name": "limitacion",
+      "type": "string",
+      "description": "Su límite principal"
+     },
+     {
+      "name": "correccion_publicada",
+      "type": "string",
+      "description": "Corrección de la revista, si la hay"
+     }
+    ]
+   }
+  },
+  {
+   "name": "otras-fuentes-es",
+   "path": "data/es/otras_fuentes.csv",
+   "title": "Noticias, informes y páginas oficiales",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "se_usa_en",
+      "type": "string",
+      "description": "tecnología, factor o sector"
+     },
+     {
+      "name": "id",
+      "type": "string",
+      "description": "Símbolo o nombre"
+     },
+     {
+      "name": "titulo",
+      "type": "string",
+      "description": "Título"
+     },
+     {
+      "name": "url",
+      "type": "string",
+      "description": "Enlace"
+     },
+     {
+      "name": "fecha",
+      "type": "string",
+      "description": "Fecha"
+     },
+     {
+      "name": "solo_titular",
+      "type": "integer",
+      "description": "1: solo se vio el titular"
+     }
+    ]
+   }
+  },
+  {
+   "name": "casos-del-pasado-es",
+   "path": "data/es/casos_del_pasado.csv",
+   "title": "149 tecnologías del pasado con las que se examinó el modelo",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "integer",
+      "description": "Número de caso"
+     },
+     {
+      "name": "nombre",
+      "type": "string",
+      "description": "Tecnología del pasado"
+     },
+     {
+      "name": "sector",
+      "type": "string",
+      "description": "Sector"
+     },
+     {
+      "name": "anio_origen",
+      "type": "integer",
+      "description": "Primera demostración documentada"
+     },
+     {
+      "name": "anio_llegada",
+      "type": "integer",
+      "description": "Uso rutinario y comercial, con el 20 % o más del máximo de su mercado principal. Vacío si no ha llegado"
+     },
+     {
+      "name": "resultado",
+      "type": "string",
+      "description": "llegó, fracasó (sin venta ni desarrollo en 20 años) o pendiente"
+     },
+     {
+      "name": "min_95",
+      "type": "integer",
+      "description": "Intervalo del modelo para el año de llegada, si llega, hecho con lo que se sabía en el año de origen"
+     },
+     {
+      "name": "min_80",
+      "type": "integer",
+      "description": "Lo mismo, 80 %"
+     },
+     {
+      "name": "max_80",
+      "type": "integer",
+      "description": "Lo mismo, 80 %"
+     },
+     {
+      "name": "max_95",
+      "type": "integer",
+      "description": "Lo mismo, 95 %"
+     },
+     {
+      "name": "p_llegada_2026",
+      "type": "number",
+      "description": "Opciones, según el modelo, de haber llegado en 2026 (de 0 a 1)"
+     },
+     {
+      "name": "dentro_95",
+      "type": "integer",
+      "description": "1 si se cumple la predicción completa del 95 %. Incluye «después de 2026 o nunca»"
+     },
+     {
+      "name": "dentro_95_si_llego",
+      "type": "integer",
+      "description": "1 si el año real cae dentro, solo para lo que llegó"
+     },
+     {
+      "name": "fechado",
+      "type": "string",
+      "description": "Cómo se fijaron las fechas"
+     }
+    ]
+   }
+  },
+  {
+   "name": "fuentes-de-los-casos-es",
+   "path": "data/es/fuentes_de_los_casos.csv",
+   "title": "De dónde sale cada fecha del pasado",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "id_caso",
+      "type": "integer",
+      "description": "Número de caso"
+     },
+     {
+      "name": "titulo",
+      "type": "string",
+      "description": "Título"
+     },
+     {
+      "name": "url",
+      "type": "string",
+      "description": "Enlace"
+     }
+    ]
+   }
+  },
+  {
+   "name": "hipotesis-es",
+   "path": "data/es/hipotesis.csv",
+   "title": "Las seis hipótesis, con umbral y resultado",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "description": "Hipótesis"
+     },
+     {
+      "name": "afirmacion",
+      "type": "string",
+      "description": "Qué se afirmaba"
+     },
+     {
+      "name": "regla",
+      "type": "string",
+      "description": "Umbral, fijado antes de la prueba"
+     },
+     {
+      "name": "resultado",
+      "type": "string",
+      "description": "Resultado"
+     },
+     {
+      "name": "aprobada",
+      "type": "integer",
+      "description": "1 sí, 0 no"
+     }
+    ]
+   }
+  },
+  {
+   "name": "cuantas-por-anio-es",
+   "path": "data/es/cuantas_por_anio.csv",
+   "title": "Cuántas de las 90 estarán en uso, de 2027 a 2100",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "anio",
+      "type": "integer",
+      "description": "Año"
+     },
+     {
+      "name": "min_95",
+      "type": "integer",
+      "description": "Cuántas de las 90 están en uso: extremo inferior, 95 %"
+     },
+     {
+      "name": "min_80",
+      "type": "integer",
+      "description": "Extremo inferior, 80 %"
+     },
+     {
+      "name": "central",
+      "type": "integer",
+      "description": "Valor central"
+     },
+     {
+      "name": "max_80",
+      "type": "integer",
+      "description": "Extremo superior, 80 %"
+     },
+     {
+      "name": "max_95",
+      "type": "integer",
+      "description": "Extremo superior, 95 %"
+     }
+    ]
+   }
+  },
+  {
+   "name": "presente-desde-el-pasado-es",
+   "path": "data/es/presente_desde_el_pasado.csv",
+   "title": "El modelo situado en cinco años del pasado",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "desde",
+      "type": "integer",
+      "description": "El modelo solo sabe lo que se sabía entonces"
+     },
+     {
+      "name": "demostradas",
+      "type": "integer",
+      "description": "Tecnologías ya demostradas"
+     },
+     {
+      "name": "en_uso_2026",
+      "type": "integer",
+      "description": "En uso de verdad en 2026"
+     },
+     {
+      "name": "min_95",
+      "type": "integer",
+      "description": "Predicción, extremo inferior"
+     },
+     {
+      "name": "central",
+      "type": "integer",
+      "description": "Predicción, valor central"
+     },
+     {
+      "name": "max_95",
+      "type": "integer",
+      "description": "Predicción, extremo superior"
+     }
+    ]
+   }
+  },
+  {
+   "name": "escenario-ia-general-2032-es",
+   "path": "data/es/escenario_ia_general_2032.csv",
+   "title": "Qué pasaría si la IA general llegara en 2032",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "simbolo",
+      "type": "string",
+      "description": "Símbolo"
+     },
+     {
+      "name": "anio",
+      "type": "integer",
+      "description": "Año"
+     },
+     {
+      "name": "p",
+      "type": "integer",
+      "description": "Opciones (%) de uso a gran escala si la IA general llegara en 2032. Es un supuesto, no una previsión"
+     }
+    ]
+   }
+  },
+  {
+   "name": "sectores-es",
+   "path": "data/es/sectores.csv",
+   "title": "Los diez sectores",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "sector",
+      "type": "string",
+      "description": "Sector"
+     },
+     {
+      "name": "hoy",
+      "type": "string",
+      "description": "Cómo está"
+     },
+     {
+      "name": "tendencia",
+      "type": "string",
+      "description": "Hacia dónde va"
+     },
+     {
+      "name": "riesgo",
+      "type": "string",
+      "description": "Qué puede salir mal"
+     }
+    ]
+   }
+  },
+  {
+   "name": "factores-es",
+   "path": "data/es/factores.csv",
+   "title": "28 factores que aceleran o frenan",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "simbolo",
+      "type": "string",
+      "description": "Símbolo"
+     },
+     {
+      "name": "nombre",
+      "type": "string",
+      "description": "Factor"
+     },
+     {
+      "name": "efecto",
+      "type": "string",
+      "description": "acelera o frena"
+     },
+     {
+      "name": "fuerza",
+      "type": "integer",
+      "description": "De 1 a 10, juicio"
+     },
+     {
+      "name": "efecto_ia",
+      "type": "integer",
+      "description": "Inteligencia artificial, de 0 a 5, juicio"
+     },
+     {
+      "name": "efecto_co",
+      "type": "integer",
+      "description": "Computación, de 0 a 5, juicio"
+     },
+     {
+      "name": "efecto_sa",
+      "type": "integer",
+      "description": "Medicina y longevidad, de 0 a 5, juicio"
+     },
+     {
+      "name": "efecto_bi",
+      "type": "integer",
+      "description": "Biotecnología y neuro, de 0 a 5, juicio"
+     },
+     {
+      "name": "efecto_es",
+      "type": "integer",
+      "description": "Espacio, de 0 a 5, juicio"
+     },
+     {
+      "name": "efecto_ma",
+      "type": "integer",
+      "description": "Materiales y fabricación, de 0 a 5, juicio"
+     },
+     {
+      "name": "efecto_en",
+      "type": "integer",
+      "description": "Energía, de 0 a 5, juicio"
+     },
+     {
+      "name": "efecto_ro",
+      "type": "integer",
+      "description": "Robótica y movilidad, de 0 a 5, juicio"
+     },
+     {
+      "name": "efecto_cl",
+      "type": "integer",
+      "description": "Clima, agua y alimentos, de 0 a 5, juicio"
+     },
+     {
+      "name": "efecto_di",
+      "type": "integer",
+      "description": "Sociedad digital, de 0 a 5, juicio"
+     },
+     {
+      "name": "cuando",
+      "type": "string",
+      "description": "Cuándo pesa más"
+     },
+     {
+      "name": "descripcion",
+      "type": "string",
+      "description": "Qué es"
+     },
+     {
+      "name": "hoy",
+      "type": "string",
+      "description": "Cómo está hoy"
+     },
+     {
+      "name": "senal",
+      "type": "string",
+      "description": "Qué vigilar"
+     }
+    ]
+   }
+  },
+  {
+   "name": "combinaciones-es",
+   "path": "data/es/combinaciones.csv",
+   "title": "29 hipótesis sobre varias tecnologías a la vez",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "description": "Identificador"
+     },
+     {
+      "name": "nombre",
+      "type": "string",
+      "description": "Combinación"
+     },
+     {
+      "name": "tecnologias",
+      "type": "string",
+      "description": "Símbolos que deben llegar todos"
+     },
+     {
+      "name": "p_antes_2100",
+      "type": "number",
+      "description": "Opciones (%) antes de 2100"
+     },
+     {
+      "name": "anio_min",
+      "type": "integer",
+      "description": "Si ocurre: inicio del margen"
+     },
+     {
+      "name": "anio_max",
+      "type": "integer",
+      "description": "Final del margen"
+     },
+     {
+      "name": "ultima",
+      "type": "string",
+      "description": "La que marca la fecha"
+     },
+     {
+      "name": "hipotesis",
+      "type": "string",
+      "description": "Qué pasaría. No tiene fuente propia"
+     },
+     {
+      "name": "implicacion",
+      "type": "string",
+      "description": "Qué implicaría"
+     }
+    ]
+   }
+  },
+  {
+   "name": "oficios-es",
+   "path": "data/es/oficios.csv",
+   "title": "39 oficios, de 2027 a 2100",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "description": "Identificador"
+     },
+     {
+      "name": "nombre",
+      "type": "string",
+      "description": "Oficio"
+     },
+     {
+      "name": "anio",
+      "type": "integer",
+      "description": "Año"
+     },
+     {
+      "name": "parte_automatizable",
+      "type": "integer",
+      "description": "Parte media (%) de sus tareas que podría hacer una máquina. Mide lo posible, no despidos"
+     },
+     {
+      "name": "min_80",
+      "type": "integer",
+      "description": "Extremo inferior, 80 %"
+     },
+     {
+      "name": "max_80",
+      "type": "integer",
+      "description": "Extremo superior, 80 %"
+     }
+    ]
+   }
+  },
+  {
+   "name": "oficios-y-oit-es",
+   "path": "data/es/oficios_y_oit.csv",
+   "title": "Nuestras cifras de oficios junto al índice de la OIT",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "oficio",
+      "type": "string",
+      "description": "Oficio"
+     },
+     {
+      "name": "parte_automatizable_2035",
+      "type": "integer",
+      "description": "Nuestra parte media (%) en 2035"
+     },
+     {
+      "name": "exposicion_oit",
+      "type": "number",
+      "description": "Exposición a la IA generativa, documento de trabajo 140 de la OIT (2025), de 0 a 1"
+     }
+    ]
+   }
+  },
+  {
+   "name": "tareas-es",
+   "path": "data/es/tareas.csv",
+   "title": "Las tareas de cada oficio",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "id_oficio",
+      "type": "string",
+      "description": "Identificador del oficio"
+     },
+     {
+      "name": "tarea",
+      "type": "string",
+      "description": "Tarea, adaptada de O*NET y ESCO"
+     },
+     {
+      "name": "peso",
+      "type": "integer",
+      "description": "Parte (%) del oficio"
+     },
+     {
+      "name": "podria_hacer_maquina",
+      "type": "integer",
+      "description": "Cuánto de la tarea (%) podría hacer una máquina si llegan sus tecnologías. Juicio"
+     },
+     {
+      "name": "tecnologias",
+      "type": "string",
+      "description": "Símbolos que necesita"
+     }
+    ]
+   }
+  },
+  {
+   "name": "oficios-posibles-es",
+   "path": "data/es/oficios_posibles.csv",
+   "title": "49 oficios que podrían nacer",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "description": "Identificador"
+     },
+     {
+      "name": "nombre",
+      "type": "string",
+      "description": "Oficio hipotético"
+     },
+     {
+      "name": "tecnologias",
+      "type": "string",
+      "description": "Símbolos de los que depende"
+     },
+     {
+      "name": "p_2035",
+      "type": "integer",
+      "description": "Opciones (%) de que la tecnología esté en 2035. No son las del oficio"
+     },
+     {
+      "name": "p_2050",
+      "type": "integer",
+      "description": "Lo mismo, 2050"
+     },
+     {
+      "name": "p_2100",
+      "type": "integer",
+      "description": "Lo mismo, 2100"
+     },
+     {
+      "name": "descripcion",
+      "type": "string",
+      "description": "Qué haría"
+     },
+     {
+      "name": "por_que",
+      "type": "string",
+      "description": "Por qué podría nacer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "lecturas-de-apoyo-es",
+   "path": "data/es/lecturas_de_apoyo.csv",
+   "title": "Otros estudios e informes leídos",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "tema",
+      "type": "string",
+      "description": "Tema"
+     },
+     {
+      "name": "referencia",
+      "type": "string",
+      "description": "Referencia"
+     },
+     {
+      "name": "url",
+      "type": "string",
+      "description": "Enlace"
+     },
+     {
+      "name": "lectura",
+      "type": "string",
+      "description": "Cuánto se leyó"
+     },
+     {
+      "name": "hallazgo",
+      "type": "string",
+      "description": "Qué tomamos"
+     },
+     {
+      "name": "limitacion",
+      "type": "string",
+      "description": "Su límite principal"
+     }
+    ]
+   }
+  }
+ ]
+}
