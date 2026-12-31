@@ -62,6 +62,6 @@ También puedes escribir a carmonpa@pm.me.
 
 Si citas una cifra, cita también su margen.
 
-Las tareas de los oficios están adaptadas de [O*NET](https://www.onetcenter.org/database.html), del Departamento de Trabajo de Estados Unidos (USDOL/ETA), con licencia CC BY 4.0. O*NET® es una marca de USDOL/ETA. También usan la clasificación [ESCO](https://esco.ec.europa.eu/) de la Comisión Europea. Las hemos resumido, unido y traducido. Nuestras condiciones no limitan lo que puedes hacer con la base de datos O*NET y la clasificación ESCO originales. Ni USDOL/ETA ni la Comisión Europea han aprobado, respaldado o probado estos cambios.
+Las tareas de los oficios están adaptadas de [O\*NET](https://www.onetcenter.org/database.html), del Departamento de Trabajo de Estados Unidos (USDOL/ETA), con licencia CC BY 4.0. O\*NET® es una marca de USDOL/ETA. También usan la clasificación [ESCO](https://esco.ec.europa.eu/) de la Comisión Europea. Las hemos resumido, unido y traducido. Nuestras condiciones no limitan lo que puedes hacer con la base de datos O\*NET y la clasificación ESCO originales. Ni USDOL/ETA ni la Comisión Europea han aprobado, respaldado o probado estos cambios.
 
 Hecho con una IA de Anthropic y dirigido por una persona. Es una investigación, no un consejo médico, legal ni de inversión.

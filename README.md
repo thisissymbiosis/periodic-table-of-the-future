@@ -62,6 +62,6 @@ You can also write to carmonpa@pm.me.
 
 If you quote a figure, quote its range too.
 
-The job tasks are adapted from [O*NET](https://www.onetcenter.org/database.html), by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under CC BY 4.0. O*NET® is a trademark of USDOL/ETA. They also use the [ESCO](https://esco.ec.europa.eu/) classification of the European Commission. We have shortened, merged and translated them. Our terms don't limit what you can do with the original O*NET database and ESCO classification. USDOL/ETA and the European Commission have not approved, endorsed or tested these changes.
+The job tasks are adapted from [O\*NET](https://www.onetcenter.org/database.html), by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under CC BY 4.0. O\*NET® is a trademark of USDOL/ETA. They also use the [ESCO](https://esco.ec.europa.eu/) classification of the European Commission. We have shortened, merged and translated them. Our terms don't limit what you can do with the original O\*NET database and ESCO classification. USDOL/ETA and the European Commission have not approved, endorsed or tested these changes.
 
 Made with an AI from Anthropic and directed by a person. This is research, not medical, legal or investment advice.
