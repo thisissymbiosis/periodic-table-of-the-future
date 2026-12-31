@@ -1,0 +1,28 @@
+name: "I have analysed the data · He analizado los datos"
+description: "A result that supports or contradicts ours · Un resultado que apoya o contradice el nuestro"
+title: "[Review] "
+body:
+  - type: textarea
+    attributes:
+      label: "What you did · Qué has hecho"
+      description: "Enough detail for someone to repeat it · Con detalle suficiente para repetirlo"
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: "What came out · Qué ha salido"
+      description: "If it contradicts us, say which figure · Si nos contradice, di qué cifra"
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: "Link to your work · Enlace a tu trabajo"
+      description: "Optional · Opcional"
+    validations:
+      required: false
+  - type: checkboxes
+    attributes:
+      label: "Permission · Permiso"
+      options:
+        - label: "I have read CONTRIBUTING.md and agree · He leído CONTRIBUTING.md y estoy de acuerdo"
+          required: true
