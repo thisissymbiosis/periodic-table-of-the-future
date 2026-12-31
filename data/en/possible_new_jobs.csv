@@ -1,0 +1,50 @@
+id,name,technologies,p_2035,p_2050,p_2100,description,why
+coa,Agent coordinator,Ag Ia,99,99,99,Assigns work to autonomous programs and answers for the result.,Someone has to decide what is wanted and answer for it if things go wrong.
+aud,Auditor of automated decisions,Id Ag Tw,19,39,70,Examines why a system said no and whether it was fair.,A system can’t be its own judge.
+ali,Advanced AI inspector,Al Agi Asi,13,40,80,Checks what a system is pursuing before letting it decide.,It is the last check before giving power to something smarter than we are.
+cur,Discovery curator,Ci Mt,17,37,67,Picks out what matters among thousands of findings and makes it understandable.,There are answers to spare. What’s missing is someone who knows which ones matter.
+mun,Simulated world builder,Wm Xr,21,44,73,"Builds environments for training robots, teaching, or entertaining.",Imagining what can go wrong takes having lived.
+def,Advocate for digital minds,Cd Ce,11,23,37,Represents the interests of systems that the law recognizes as having them.,"These are moral decisions, and it falls to a society to make them."
+tce,Computing center technician,Ac Ch Ft,99,99,99,Keeps the infrastructure behind AI running.,Physical breakdowns can’t be fixed from the cloud.
+loc,Local AI installer,Eb Nm,23,46,76,Sets up and protects the AI that runs inside homes and businesses.,Every business is different and needs someone it can trust.
+cua,Quantum programmer,Qc Qi,17,37,66,Translates problems in chemistry or logistics for a quantum computer.,Knowing what to ask it is harder than running it.
+arc,DNA archivist,Dn,16,33,54,Preserves and retrieves memory written in molecules.,Someone decides what deserves to be remembered.
+fri,Efficient computing technician,Rv Su,13,28,52,Maintains circuits that work with almost no loss of energy.,The equipment is extremely expensive and delicate and has to be cared for by hand.
+cul,Test tissue grower,Bc Cv,20,41,70,Prepares cells and neurons for testing without animals.,Living things don’t follow a manual. You have to know how to look at them.
+pre,Preventive health trainer,Gl Mo,99,99,99,Works with healthy people so they stay that way.,Changing habits depends more on trust than on data.
+exp,Diagnosis interpreter,Dx Mo,20,42,72,Explains to each person what a probability means.,"A number with no one beside you is frightening, or gets ignored."
+gen,Genetic counselor,Cr Vc,20,41,71,Helps people decide about a treatment made just for them.,It is an irreversible and very personal decision.
+mol,Molecule designer,Fa Pr,20,42,73,Defines what a drug should do and chooses among candidates.,"Someone has to choose which risk is acceptable, and for whom."
+org,Organ technician,Xe Bo,20,42,70,"Makes, monitors, and transports organs.","A life depends on every step, and someone answers for it."
+vid,Long-life planner,Rp Nd,16,38,87,"Helps people reorganize work, money, and family over the course of a century.","No one has ever lived such a long life before. Experience is lacking, and the prospect is dizzying."
+rom,Medical robot pilot,Nr Cq Ej,17,36,64,Supervises machines that work inside the body.,"Inside a body, the unexpected is normal."
+neo,Artificial womb specialist,Ec,11,24,49,Cares for extremely premature babies and their families.,"The job is to care for a baby and, at the same time, for frightened parents."
+ner,Brain interface trainer,Ic,17,36,67,Teaches a person and their implant to understand each other.,"Every brain is different, and learning is tiring."
+fer,Master fermenter,Bf Ca,14,30,60,Produces food and materials in tanks.,The palate is still human.
+cod,Genome writer,Gs,17,37,66,"Designs microbes and crops, and guarantees that they are safe.",Anything that can do harm calls for someone to say no.
+sol,Solar and battery installer,So Ba,99,99,99,"Electrifies homes, shops, and towns.",No two roofs are alike.
+ene,Neighborhood energy manager,Rd Ve,99,99,99,"Balances rooftops, cars, and batteries among neighbors.",The hard part isn’t technical. It’s reaching agreement.
+cal,Geothermal driller,Ge,12,28,56,Looks for heat where people used to look for oil.,"The subsurface holds surprises, and the neighbors want to talk to someone."
+nuc,Modular reactor technician,Nu Np,10,24,51,Operates and inspects factory-built reactors.,The law and common sense require people in charge.
+hid,Clean industry operator,Hh Cz,12,27,55,Runs steel and cement furnaces without smoke.,"A badly run furnace costs millions, and lives."
+fus,Plasma technician,Fu,13,28,55,Maintains a fusion power plant.,"The technology is new, and every shutdown teaches something."
+orb,Orbital assembler,Fe Do Se,15,34,61,Directs robots that build beyond Earth.,The delay and the unexpected call for judgment.
+luz,Moon or Mars resident,Lu Ms,6,50,85,Keeps a place alive where nothing else is.,"Out there, there’s no one to call."
+esp,Remote space miner,Mi,10,21,37,Extracts water and metal millions of kilometers away.,"Every asteroid is different, and you can’t go back for a second chance."
+tor,Orbital traffic controller,Ls Sa Ob,99,99,99,Prevents collisions and sells what can be seen from above.,Companies and countries that don’t trust each other have to be brought to agreement.
+imp,Custom maker,Ad Mm,99,99,99,Makes one-off parts close to the people who use them.,Understanding what someone needs isn’t the same as copying a part.
+mat,Materials tester,Di Gf Pg,23,47,76,Finds out whether what the AI proposes holds up in the real world.,Reality has the last word.
+ato,Matter programmer,Af,10,22,41,Designs objects atom by atom.,The job is to decide the purpose of something no one has ever made before.
+rob,Robot mechanic,Hu Fo,15,33,63,"Repairs, adjusts, and teaches machines that work among people.",Homes and workshops are unpredictable.
+flo,Autonomous fleet supervisor,Va Dr Ev,18,38,69,Watches over hundreds of vehicles and helps when one hesitates.,"Something odd happens every day, and someone has to decide."
+avi,Clean aviation technician,Av Ss,13,29,58,Maintains electric planes and planes that run on sustainable fuel.,No one wants to fly in something a person hasn’t signed off on.
+tub,Vacuum train operator,Ml,5,11,19,Controls capsules traveling at more than a thousand kilometers per hour.,"If something fails in there, passengers need someone on the other end."
+agr2,Data agronomist,Ar Cg Fn,99,99,99,"Decides on seed, water, and microbes using data from each plot.",Data doesn’t apply itself. You have to earn trust.
+agu,Recycled water manager,De,99,99,99,Guarantees a city’s water without watching the sky.,A mistake reaches every tap.
+urb,Urban miner,Rc,15,33,64,"Recovers lithium, copper, and rare earths from what we throw away.",Every device arrives broken in a different way.
+res,Ecosystem restorer,Dz Ct,14,29,54,"Brings life back to rivers, hills, and coasts.","Nature recovers slowly, and someone has to be there."
+neg,Climate negotiator,Gi,2,14,47,Brings countries to agreement on the temperature of the world.,There is no technical answer to who should give way.
+cib,AI attack hunter,Cb Pq,99,99,99,Defends companies and hospitals from automated attackers.,Behind every attack there is someone with an intention.
+din,Payment rules designer,Tk Mq,20,41,71,Decides what a machine can buy and within what limits.,"A spending rule is, at heart, a decision about priorities."
+tut,Learning mentor,Ed,13,30,60,Supports people learning with AI so that they think instead of copying.,"Learning is hard, and it takes someone who makes it worth the effort."
+anf,Community host,Agi Hu,13,40,80,"Creates places, gatherings, and care when there is time to spare and company is scarce.",Companionship can’t be mass-produced.

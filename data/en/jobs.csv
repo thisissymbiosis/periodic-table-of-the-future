@@ -1,0 +1,430 @@
+id,name,year,automatable_share,low_80,high_80
+adm,Administrative assistant,2027,12,11,11
+adm,Administrative assistant,2030,16,11,11
+adm,Administrative assistant,2035,21,11,70
+adm,Administrative assistant,2040,25,11,70
+adm,Administrative assistant,2045,30,11,70
+adm,Administrative assistant,2050,34,11,86
+adm,Administrative assistant,2060,39,11,86
+adm,Administrative assistant,2070,45,11,86
+adm,Administrative assistant,2080,49,11,86
+adm,Administrative assistant,2090,53,11,86
+adm,Administrative assistant,2100,56,11,86
+con,Accountant,2027,5,3,3
+con,Accountant,2030,9,3,3
+con,Accountant,2035,15,3,77
+con,Accountant,2040,20,3,77
+con,Accountant,2045,25,3,77
+con,Accountant,2050,29,3,77
+con,Accountant,2060,35,3,77
+con,Accountant,2070,41,3,77
+con,Accountant,2080,45,3,77
+con,Accountant,2090,48,3,77
+con,Accountant,2100,52,3,77
+tel,Call center agent,2027,21,20,20
+tel,Call center agent,2030,25,20,20
+tel,Call center agent,2035,31,20,90
+tel,Call center agent,2040,36,20,90
+tel,Call center agent,2045,40,20,90
+tel,Call center agent,2050,45,20,90
+tel,Call center agent,2060,50,20,90
+tel,Call center agent,2070,55,20,90
+tel,Call center agent,2080,59,20,90
+tel,Call center agent,2090,63,20,90
+tel,Call center agent,2100,66,20,90
+tra,Translator,2027,67,67,67
+tra,Translator,2030,68,67,67
+tra,Translator,2035,69,67,83
+tra,Translator,2040,70,67,83
+tra,Translator,2045,71,67,83
+tra,Translator,2050,72,67,83
+tra,Translator,2060,73,67,83
+tra,Translator,2070,75,67,83
+tra,Translator,2080,76,67,83
+tra,Translator,2090,76,67,83
+tra,Translator,2100,77,67,83
+red,Writer and journalist,2027,36,36,36
+red,Writer and journalist,2030,38,36,38
+red,Writer and journalist,2035,40,36,62
+red,Writer and journalist,2040,42,36,62
+red,Writer and journalist,2045,43,36,62
+red,Writer and journalist,2050,45,36,63
+red,Writer and journalist,2060,47,36,63
+red,Writer and journalist,2070,49,36,63
+red,Writer and journalist,2080,51,36,63
+red,Writer and journalist,2090,52,36,63
+red,Writer and journalist,2100,54,36,63
+dis,Graphic designer,2027,62,63,63
+dis,Graphic designer,2030,63,63,63
+dis,Graphic designer,2035,64,63,76
+dis,Graphic designer,2040,65,63,76
+dis,Graphic designer,2045,66,63,76
+dis,Graphic designer,2050,67,63,76
+dis,Graphic designer,2060,68,63,76
+dis,Graphic designer,2070,69,63,76
+dis,Graphic designer,2080,70,63,76
+dis,Graphic designer,2090,71,63,76
+dis,Graphic designer,2100,71,63,76
+pro,Programmer,2027,6,4,4
+pro,Programmer,2030,9,4,4
+pro,Programmer,2035,16,4,74
+pro,Programmer,2040,20,4,74
+pro,Programmer,2045,25,4,74
+pro,Programmer,2050,29,4,74
+pro,Programmer,2060,34,4,74
+pro,Programmer,2070,39,4,74
+pro,Programmer,2080,44,4,74
+pro,Programmer,2090,47,4,74
+pro,Programmer,2100,50,4,74
+abo,Lawyer,2027,34,33,33
+abo,Lawyer,2030,35,33,33
+abo,Lawyer,2035,38,33,64
+abo,Lawyer,2040,40,33,64
+abo,Lawyer,2045,42,33,64
+abo,Lawyer,2050,44,33,64
+abo,Lawyer,2060,46,33,64
+abo,Lawyer,2070,49,33,64
+abo,Lawyer,2080,50,33,64
+abo,Lawyer,2090,52,33,64
+abo,Lawyer,2100,53,33,64
+fin,Financial analyst,2027,17,16,16
+fin,Financial analyst,2030,21,16,16
+fin,Financial analyst,2035,26,16,76
+fin,Financial analyst,2040,30,16,76
+fin,Financial analyst,2045,34,16,76
+fin,Financial analyst,2050,38,16,76
+fin,Financial analyst,2060,42,16,76
+fin,Financial analyst,2070,47,16,76
+fin,Financial analyst,2080,50,16,76
+fin,Financial analyst,2090,53,16,76
+fin,Financial analyst,2100,56,16,76
+inv,Researcher,2027,13,12,12
+inv,Researcher,2030,15,12,27
+inv,Researcher,2035,20,12,33
+inv,Researcher,2040,23,12,49
+inv,Researcher,2045,26,12,49
+inv,Researcher,2050,30,12,53
+inv,Researcher,2060,34,12,69
+inv,Researcher,2070,38,12,69
+inv,Researcher,2080,41,12,69
+inv,Researcher,2090,44,12,69
+inv,Researcher,2100,47,24,69
+prf,Teacher,2027,2,1,1
+prf,Teacher,2030,5,1,7
+prf,Teacher,2035,9,1,55
+prf,Teacher,2040,13,1,55
+prf,Teacher,2045,16,1,61
+prf,Teacher,2050,20,1,61
+prf,Teacher,2060,24,1,62
+prf,Teacher,2070,28,1,62
+prf,Teacher,2080,32,1,62
+prf,Teacher,2090,35,1,62
+prf,Teacher,2100,38,1,62
+med,Family doctor,2027,36,36,36
+med,Family doctor,2030,38,36,48
+med,Family doctor,2035,41,36,52
+med,Family doctor,2040,43,36,56
+med,Family doctor,2045,45,36,64
+med,Family doctor,2050,46,36,64
+med,Family doctor,2060,49,36,64
+med,Family doctor,2070,51,36,68
+med,Family doctor,2080,53,36,68
+med,Family doctor,2090,55,36,68
+med,Family doctor,2100,56,40,68
+rad,Radiologist,2027,9,8,8
+rad,Radiologist,2030,12,8,20
+rad,Radiologist,2035,17,8,48
+rad,Radiologist,2040,20,8,53
+rad,Radiologist,2045,23,8,59
+rad,Radiologist,2050,27,8,59
+rad,Radiologist,2060,31,8,64
+rad,Radiologist,2070,35,8,64
+rad,Radiologist,2080,38,8,64
+rad,Radiologist,2090,41,8,64
+rad,Radiologist,2100,43,13,64
+cir,Surgeon,2027,20,19,19
+cir,Surgeon,2030,22,19,32
+cir,Surgeon,2035,25,19,38
+cir,Surgeon,2040,28,19,43
+cir,Surgeon,2045,30,19,48
+cir,Surgeon,2050,33,19,51
+cir,Surgeon,2060,36,19,59
+cir,Surgeon,2070,39,19,59
+cir,Surgeon,2080,42,21,62
+cir,Surgeon,2090,44,22,62
+cir,Surgeon,2100,46,27,62
+enf,Nurse,2027,13,12,12
+enf,Nurse,2030,16,12,33
+enf,Nurse,2035,20,12,37
+enf,Nurse,2040,23,12,41
+enf,Nurse,2045,26,12,43
+enf,Nurse,2050,29,12,60
+enf,Nurse,2060,33,12,64
+enf,Nurse,2070,37,12,66
+enf,Nurse,2080,40,14,66
+enf,Nurse,2090,43,14,66
+enf,Nurse,2100,45,14,66
+cui,Caregiver,2027,12,11,11
+cui,Caregiver,2030,14,11,15
+cui,Caregiver,2035,18,11,58
+cui,Caregiver,2040,21,11,58
+cui,Caregiver,2045,23,11,62
+cui,Caregiver,2050,26,11,62
+cui,Caregiver,2060,30,11,62
+cui,Caregiver,2070,34,11,62
+cui,Caregiver,2080,37,11,62
+cui,Caregiver,2090,39,11,62
+cui,Caregiver,2100,41,11,62
+psi,Psychologist,2027,56,56,56
+psi,Psychologist,2030,56,56,57
+psi,Psychologist,2035,56,56,59
+psi,Psychologist,2040,56,56,59
+psi,Psychologist,2045,56,56,59
+psi,Psychologist,2050,57,56,59
+psi,Psychologist,2060,57,56,59
+psi,Psychologist,2070,57,56,59
+psi,Psychologist,2080,57,56,59
+psi,Psychologist,2090,57,56,59
+psi,Psychologist,2100,58,56,59
+far,Pharmacist,2027,24,24,24
+far,Pharmacist,2030,26,24,34
+far,Pharmacist,2035,30,24,53
+far,Pharmacist,2040,32,24,53
+far,Pharmacist,2045,35,24,53
+far,Pharmacist,2050,38,24,76
+far,Pharmacist,2060,42,24,76
+far,Pharmacist,2070,46,24,76
+far,Pharmacist,2080,49,24,76
+far,Pharmacist,2090,51,24,76
+far,Pharmacist,2100,54,24,76
+rep,Taxi and delivery driver,2027,1,0,0
+rep,Taxi and delivery driver,2030,5,0,14
+rep,Taxi and delivery driver,2035,12,0,53
+rep,Taxi and delivery driver,2040,16,0,53
+rep,Taxi and delivery driver,2045,21,0,66
+rep,Taxi and delivery driver,2050,26,0,73
+rep,Taxi and delivery driver,2060,32,0,73
+rep,Taxi and delivery driver,2070,38,0,86
+rep,Taxi and delivery driver,2080,44,0,86
+rep,Taxi and delivery driver,2090,47,0,86
+rep,Taxi and delivery driver,2100,51,13,86
+cam,Truck driver,2027,1,0,0
+cam,Truck driver,2030,5,0,21
+cam,Truck driver,2035,12,0,54
+cam,Truck driver,2040,17,0,54
+cam,Truck driver,2045,21,0,63
+cam,Truck driver,2050,26,0,77
+cam,Truck driver,2060,33,0,77
+cam,Truck driver,2070,39,0,87
+cam,Truck driver,2080,44,0,87
+cam,Truck driver,2090,48,0,87
+cam,Truck driver,2100,52,10,87
+pil,Pilot,2027,5,3,3
+pil,Pilot,2030,9,3,5
+pil,Pilot,2035,15,3,75
+pil,Pilot,2040,20,3,75
+pil,Pilot,2045,25,3,75
+pil,Pilot,2050,30,3,81
+pil,Pilot,2060,36,3,81
+pil,Pilot,2070,42,3,81
+pil,Pilot,2080,46,3,81
+pil,Pilot,2090,50,4,81
+pil,Pilot,2100,54,4,81
+caj,Cashier,2027,12,11,11
+caj,Cashier,2030,16,11,42
+caj,Cashier,2035,22,11,50
+caj,Cashier,2040,27,11,56
+caj,Cashier,2045,32,11,56
+caj,Cashier,2050,36,11,78
+caj,Cashier,2060,42,11,87
+caj,Cashier,2070,47,11,87
+caj,Cashier,2080,52,11,87
+caj,Cashier,2090,55,19,87
+caj,Cashier,2100,59,19,87
+dep,Sales clerk,2027,17,17,17
+dep,Sales clerk,2030,19,17,28
+dep,Sales clerk,2035,23,17,44
+dep,Sales clerk,2040,25,17,45
+dep,Sales clerk,2045,28,17,45
+dep,Sales clerk,2050,31,17,73
+dep,Sales clerk,2060,35,17,74
+dep,Sales clerk,2070,39,17,74
+dep,Sales clerk,2080,42,17,74
+dep,Sales clerk,2090,45,17,74
+dep,Sales clerk,2100,48,17,74
+alm,Warehouse worker,2027,1,0,0
+alm,Warehouse worker,2030,5,0,4
+alm,Warehouse worker,2035,11,0,78
+alm,Warehouse worker,2040,16,0,78
+alm,Warehouse worker,2045,21,0,82
+alm,Warehouse worker,2050,25,0,86
+alm,Warehouse worker,2060,32,0,86
+alm,Warehouse worker,2070,38,0,89
+alm,Warehouse worker,2080,44,0,89
+alm,Warehouse worker,2090,48,0,89
+alm,Warehouse worker,2100,51,3,89
+ope,Factory worker,2027,2,0,0
+ope,Factory worker,2030,6,0,21
+ope,Factory worker,2035,14,0,63
+ope,Factory worker,2040,19,0,67
+ope,Factory worker,2045,24,0,70
+ope,Factory worker,2050,30,0,87
+ope,Factory worker,2060,37,0,88
+ope,Factory worker,2070,43,0,91
+ope,Factory worker,2080,49,3,91
+ope,Factory worker,2090,53,3,91
+ope,Factory worker,2100,57,4,91
+alb,Bricklayer,2027,3,2,2
+alb,Bricklayer,2030,6,2,3
+alb,Bricklayer,2035,11,2,69
+alb,Bricklayer,2040,14,2,69
+alb,Bricklayer,2045,18,2,69
+alb,Bricklayer,2050,22,2,70
+alb,Bricklayer,2060,27,2,70
+alb,Bricklayer,2070,32,2,70
+alb,Bricklayer,2080,36,2,70
+alb,Bricklayer,2090,39,2,70
+alb,Bricklayer,2100,42,2,70
+ele,Electrician and plumber,2027,1,0,0
+ele,Electrician and plumber,2030,4,0,10
+ele,Electrician and plumber,2035,8,0,44
+ele,Electrician and plumber,2040,11,0,44
+ele,Electrician and plumber,2045,14,0,44
+ele,Electrician and plumber,2050,17,0,54
+ele,Electrician and plumber,2060,21,0,54
+ele,Electrician and plumber,2070,24,0,54
+ele,Electrician and plumber,2080,28,0,54
+ele,Electrician and plumber,2090,30,0,54
+ele,Electrician and plumber,2100,33,0,54
+mec,Mechanic,2027,1,0,0
+mec,Mechanic,2030,3,0,6
+mec,Mechanic,2035,8,0,50
+mec,Mechanic,2040,11,0,50
+mec,Mechanic,2045,14,0,50
+mec,Mechanic,2050,17,0,62
+mec,Mechanic,2060,22,0,62
+mec,Mechanic,2070,26,0,62
+mec,Mechanic,2080,30,0,62
+mec,Mechanic,2090,33,0,62
+mec,Mechanic,2100,35,0,62
+agr,Farmer,2027,38,38,38
+agr,Farmer,2030,40,38,45
+agr,Farmer,2035,43,38,66
+agr,Farmer,2040,45,38,66
+agr,Farmer,2045,47,38,68
+agr,Farmer,2050,49,38,73
+agr,Farmer,2060,51,38,73
+agr,Farmer,2070,54,38,75
+agr,Farmer,2080,56,38,75
+agr,Farmer,2090,58,38,75
+agr,Farmer,2100,59,38,75
+gan,Livestock farmer,2027,23,23,23
+gan,Livestock farmer,2030,25,23,26
+gan,Livestock farmer,2035,29,23,63
+gan,Livestock farmer,2040,32,23,66
+gan,Livestock farmer,2045,34,23,66
+gan,Livestock farmer,2050,37,23,67
+gan,Livestock farmer,2060,40,23,69
+gan,Livestock farmer,2070,43,23,69
+gan,Livestock farmer,2080,46,23,69
+gan,Livestock farmer,2090,48,25,69
+gan,Livestock farmer,2100,50,25,69
+coc,Cook,2027,1,0,0
+coc,Cook,2030,4,0,3
+coc,Cook,2035,9,0,68
+coc,Cook,2040,13,0,68
+coc,Cook,2045,17,0,68
+coc,Cook,2050,21,0,73
+coc,Cook,2060,26,0,74
+coc,Cook,2070,32,0,74
+coc,Cook,2080,36,0,74
+coc,Cook,2090,39,0,74
+coc,Cook,2100,43,0,74
+mar,Waiter,2027,20,19,19
+mar,Waiter,2030,23,19,26
+mar,Waiter,2035,28,19,78
+mar,Waiter,2040,31,19,78
+mar,Waiter,2045,35,19,78
+mar,Waiter,2050,38,19,85
+mar,Waiter,2060,43,19,85
+mar,Waiter,2070,48,19,85
+mar,Waiter,2080,52,19,85
+mar,Waiter,2090,55,19,85
+mar,Waiter,2100,58,19,85
+lim,Cleaner,2027,1,0,0
+lim,Cleaner,2030,5,0,0
+lim,Cleaner,2035,11,0,82
+lim,Cleaner,2040,15,0,82
+lim,Cleaner,2045,19,0,82
+lim,Cleaner,2050,24,0,83
+lim,Cleaner,2060,30,0,83
+lim,Cleaner,2070,36,0,83
+lim,Cleaner,2080,41,0,83
+lim,Cleaner,2090,45,0,83
+lim,Cleaner,2100,48,0,83
+vig,Security guard,2027,17,16,16
+vig,Security guard,2030,21,16,32
+vig,Security guard,2035,27,16,43
+vig,Security guard,2040,31,16,54
+vig,Security guard,2045,35,16,58
+vig,Security guard,2050,39,16,66
+vig,Security guard,2060,44,16,70
+vig,Security guard,2070,49,27,82
+vig,Security guard,2080,53,27,82
+vig,Security guard,2090,56,27,82
+vig,Security guard,2100,58,32,82
+min,Miner,2027,1,0,0
+min,Miner,2030,4,0,18
+min,Miner,2035,10,0,30
+min,Miner,2040,14,0,39
+min,Miner,2045,19,0,42
+min,Miner,2050,23,0,52
+min,Miner,2060,28,0,57
+min,Miner,2070,34,3,60
+min,Miner,2080,38,9,69
+min,Miner,2090,41,12,72
+min,Miner,2100,45,18,72
+pet,Oil and gas worker,2027,1,0,0
+pet,Oil and gas worker,2030,4,0,20
+pet,Oil and gas worker,2035,10,0,28
+pet,Oil and gas worker,2040,13,0,35
+pet,Oil and gas worker,2045,17,0,43
+pet,Oil and gas worker,2050,21,0,53
+pet,Oil and gas worker,2060,26,0,67
+pet,Oil and gas worker,2070,31,0,67
+pet,Oil and gas worker,2080,35,0,67
+pet,Oil and gas worker,2090,38,0,67
+pet,Oil and gas worker,2100,41,15,67
+mus,Musician and actor,2027,14,14,14
+mus,Musician and actor,2030,14,14,17
+mus,Musician and actor,2035,15,14,18
+mus,Musician and actor,2040,15,14,18
+mus,Musician and actor,2045,16,14,21
+mus,Musician and actor,2050,16,14,21
+mus,Musician and actor,2060,17,14,21
+mus,Musician and actor,2070,17,14,21
+mus,Musician and actor,2080,18,14,21
+mus,Musician and actor,2090,18,14,21
+mus,Musician and actor,2100,18,14,21
+pel,Hairdresser,2027,5,5,5
+pel,Hairdresser,2030,8,5,9
+pel,Hairdresser,2035,12,5,53
+pel,Hairdresser,2040,14,5,53
+pel,Hairdresser,2045,17,5,53
+pel,Hairdresser,2050,20,5,58
+pel,Hairdresser,2060,24,5,58
+pel,Hairdresser,2070,28,5,58
+pel,Hairdresser,2080,31,5,58
+pel,Hairdresser,2090,34,5,58
+pel,Hairdresser,2100,36,5,58
+jue,Judge and public official,2027,36,36,36
+jue,Judge and public official,2030,37,36,36
+jue,Judge and public official,2035,38,36,53
+jue,Judge and public official,2040,39,36,53
+jue,Judge and public official,2045,41,36,53
+jue,Judge and public official,2050,42,36,53
+jue,Judge and public official,2060,43,36,53
+jue,Judge and public official,2070,44,36,53
+jue,Judge and public official,2080,45,36,53
+jue,Judge and public official,2090,46,36,53
+jue,Judge and public official,2100,47,36,53

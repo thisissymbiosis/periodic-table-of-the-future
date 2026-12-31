@@ -1,0 +1,7 @@
+id,claim,pass_rule,result,passed
+H1,The intervals are honest,"The 95% interval contains the real outcome in at least 138 of 149 cases, and in at least 93 of the 99 that arrived",147 of 149; 98 of 99,1
+H2,The model beats a simple rule,"Its Brier score at 30 years is lower than repeating the known frequency, and the 95% confidence interval of the difference excludes zero",Difference -0.012 (95% CI -0.028 to 0.004),0
+H3,It tells what arrives from what does not,"Area under the curve of at least 0.70, with the lower limit of its confidence interval above 0.50",0.57 (95% CI 0.48 to 0.66),0
+H4,Lead times differ by field,Curves by field predict better than one common curve in the 40 tuning cases,"Improvement 0.42, standard error 0.81. It meets the rule, but it may be chance",1
+H5,It reproduces the present,"From 1850, 1900, 1950, 1980 and 2000, the 95% interval contains the real number in use in 2026",5 of 5,1
+H6,The jobs model measures something real,Spearman correlation of at least 0.50 with the ILO exposure index,0.58 (95% CI 0.30 to 0.78),1

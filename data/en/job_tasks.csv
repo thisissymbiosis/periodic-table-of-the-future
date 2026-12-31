@@ -1,0 +1,331 @@
+job_id,task,weight,machine_could_do,technologies
+adm,"Enter and update data in files, inventories, mailing lists and databases",22,95,Ag
+adm,"Handle calls and inquiries from customers and coworkers, take messages and pass on notices",18,82,Ag
+adm,"Gather, copy, sort, file and locate office documents",14,75,Ag Hu
+adm,"Open, sort and distribute mail, and answer correspondence",12,75,Ag Hu
+adm,"Type, format, proofread and revise documents and reports on the computer",12,95,Ia
+adm,"Prepare and send invoices, contracts, forms and expense reports, and do basic bookkeeping",10,95,Ag
+adm,"Manage calendars, schedule appointments and shifts, and prepare agendas and minutes",7,95,Ag
+adm,"Order and track supplies, run errands and operate copiers, scanners and other equipment",5,67,Ag Hu
+con,Process invoices and assign each entry to its ledger account,22,95,Ag
+con,"Review accounts, find discrepancies and reconcile the differences",18,75,Ag
+con,Calculate taxes and prepare clients’ returns,20,82,Ag
+con,Make adjusting entries and prepare financial statements and annual accounts,12,75,Ag
+con,"Check that records, payroll and controls comply with the rules, and detect irregularities",9,75,Ag
+con,Prepare budgets and compare projected income and expenses with actual figures,6,75,Ag
+con,"Report to and advise clients or executives on accounting, financial and tax matters",10,50,Ia Ag
+con,Represent clients before the tax authorities,3,25,Ag
+tel,Talk to customers by phone to give information on products and services or take complaints,32,95,Ia Ag
+tel,"Call individuals or businesses to sell, following or adapting a script",17,75,Ag
+tel,"Log every contact, inquiry, complaint, order and action taken in the system",17,95,Ag
+tel,"Process new accounts, cancellations, contracts, data changes, charges and payments on the computer",13,95,Ag
+tel,"Resolve service or billing complaints through exchanges, refunds or adjustments",10,75,Ag
+tel,Get back to customers with an answer and check that the problem was resolved,7,95,Ag
+tel,Refer unresolved complaints to other departments,4,95,Ag
+tra,"Read written texts and rewrite them in another language, preserving meaning and style",42,88,Ia
+tra,"Correct, edit and review texts that have already been translated",18,75,Ia
+tra,"Consult dictionaries, term banks and other references, and compile terminology",12,95,Ia Ag
+tra,Check that technical terms are correct and consistent across versions,8,95,Ia
+tra,Adapt software and technical documentation to another language and culture,10,75,Ag
+tra,"Check against the original or consult the author to clarify content, nuance and context",5,75,Ag Ia
+tra,"Discuss requirements and rates with the client, and protect the confidentiality of the material",5,50,Ag
+red,"Write news stories, reports and scripts for publication or broadcast",30,75,Ia
+red,"Research background and check facts in archives, documents and public records",17,75,Ag
+red,Arrange and conduct interviews with sources and knowledgeable people,14,33,Ag
+red,"Follow current events, assess tips, and pitch stories or take assignments",10,75,Ag
+red,"Review notes, select material and decide on angle, length and format",9,50,Ia
+red,"Edit copy and fit it to the edition, time or space available",9,95,Ia
+red,"Go to the scene of the news, take photos or video and file the story",7,25,Hu Ia
+red,"Cultivate sources and talk with editors, readers and the public",4,25,Ag Ia
+dis,"Compose layouts on the computer, setting the size and position of images, text and type",28,88,Ia
+dis,"Create logos, illustrations, graphics and images with design software",22,75,Ia
+dis,"Develop design concepts, sketches and samples",13,75,Ia
+dis,Review final designs and rework them based on feedback from clients or supervisors,14,75,Ia
+dis,Prepare digital files for printing and give instructions to those who assemble the work,9,82,Ag
+dis,Meet with clients to agree on the design,7,25,Ia Ag
+dis,"Research the target audience, new software and design ideas",4,75,Ag
+dis,"Maintain an archive of images, photos and past work",3,95,Ag
+pro,Write and update programs based on requirements or diagrams,22,88,Ag
+pro,"Find and fix errors, and recheck the result",18,88,Ag
+pro,Modify and extend existing programs to adapt them or improve their performance,15,82,Ag
+pro,"Analyze user needs and design the system according to cost, schedule and performance",12,58,Ag
+pro,"Run tests and validations, and review other programmers’ code",11,75,Ag
+pro,"Meet with engineers, managers and clients about design, limits and project status",13,25,Ag Ia
+pro,"Document code and write reports, specifications and manuals",5,95,Ia Ag
+pro,Coordinate installations and help users and operators solve problems,4,75,Ag
+abo,"Draft and review contracts, wills, deeds and other legal documents",20,75,Ia
+abo,"Draft complaints, court filings, legal opinions and appeals",15,75,Ia Ag
+abo,"Find and study laws, rulings and records that apply to the case",18,95,Ag
+abo,"Advise clients on rights, transactions, liability and lawsuits",14,50,Ia
+abo,"Interview clients and witnesses, gather evidence and review the case documents",10,50,Ag
+abo,Assess the likely outcome and prepare the strategy and arguments,7,50,Ia Ag
+abo,"Represent clients before courts and agencies, present evidence and question witnesses",6,25,Ia
+abo,Negotiate settlements and contracts with the other party,5,25,Ag
+abo,Manage the law office and supervise support staff,5,50,Ag
+fin,Build and use financial models to solve problems or measure the effect of transactions,22,75,Ag
+fin,Prepare charts and tables in spreadsheets for technical reports,18,95,Ia Ag
+fin,"Write and present reports on companies, industries and economic trends",18,75,Ag Ia
+fin,"Interpret prices, returns and risk, and value or compare securities",13,75,Ag
+fin,"Follow news and data on the economy, industries and companies, and prepare forecasts",11,95,Ag
+fin,Recommend investments and their timing to companies or clients,6,50,Ag
+fin,Prepare presentations and materials for financing or purchase and sale deals,6,75,Ag
+fin,"Meet with clients, lawyers, accountants and bankers, and maintain the relationship",6,25,Ag Ia
+inv,"Run laboratory tests and analyses using chromatography, spectroscopy or other techniques",24,75,Ci Hu Ag
+inv,"Prepare solutions, reagents and samples for tests",10,75,Hu
+inv,"Collect samples and data on organisms and their environment, and identify species",8,50,Hu Ia
+inv,Process and analyze data by computer and interpret results,18,82,Ag
+inv,"Write papers, technical reports and specifications, and communicate the results",14,75,Ia Ag
+inv,Write funding applications and review proposals,9,75,Ia Ag
+inv,"Develop new methods, products or tests and consult other scientists about them",7,50,Ci
+inv,Supervise technicians and students,5,25,Ag Ia
+inv,"Maintain instruments, buy supplies and oversee laboratory safety",5,50,Hu Ag
+prf,"Explain the subject in class through lectures, discussions, demonstrations and audiovisual media",30,50,Ed
+prf,Adapt explanations and materials to each student and give extra support to those who need it,15,75,Ed
+prf,Maintain rules and order in the classroom and observe behavior and well-being,9,8,Ia
+prf,"Plan lessons, set objectives and prepare materials and the classroom",19,75,Ed
+prf,"Prepare, give and grade exams, assignments and homework",15,88,Ed
+prf,"Keep student records, write reports and complete school paperwork",6,95,Ag
+prf,"Meet with families, other teachers and specialists, and guide students",4,25,Ag Ia
+prf,Monitor hallways or the cafeteria and accompany field trips and extracurricular activities,2,25,Hu
+med,"Ask about symptoms and medical history, and examine the patient at the office",25,50,Ia Hu
+med,Record and maintain the medical record and examination results,18,95,Ia
+med,"Order and interpret tests, review the patient’s history and establish the diagnosis",16,75,Dx Ia
+med,"Prescribe or administer treatments, medicines and vaccines",13,50,Ag
+med,"Explain results and treatments, and give advice on diet, activity and prevention",12,75,Ia
+med,Monitor patients’ progress and adjust treatments,8,75,Ag
+med,"Refer to specialists and coordinate care with nursing, pharmacy and social work",5,75,Ag
+med,Train residents and prepare health reports or programs,3,50,Ia
+rad,"Examine and interpret X-rays, CT scans, MRIs, ultrasounds and mammograms on screen",30,75,Dx
+rad,Write reports of the findings and document procedures,14,95,Dx Ia
+rad,"Review requests and medical history, and decide on the technique for each study",13,75,Ag
+rad,Discuss cases and results with other doctors,12,33,Ia
+rad,"Perform biopsies, place catheters and carry out other image-guided procedures, and treat complications",11,42,Cq
+rad,"Inform patients about tests, risks, alternatives and results",4,50,Ia
+rad,Give instructions to technical staff and monitor image quality and radiation protection,9,58,Dx Ag
+rad,"Keep up with training, teach and take part in quality improvement",7,33,Ia
+cir,"Operate on the patient with surgical instruments, following established techniques",22,58,Cq
+cir,"Check instruments, equipment and operating room sterility before operating",4,75,Hu
+cir,"Examine the patient, review medical history and tests, and decide whether and how to operate",16,50,Dx Ia
+cir,"Prescribe care and medication before and after surgery, and visit surgical patients",12,50,Ag
+cir,Prepare medical histories and document cases,20,95,Ia
+cir,Consult other doctors about cases and refer patients,8,50,Ag
+cir,"Direct and coordinate nursing staff, assistants and residents",6,25,Ag
+cir,"Plan operating rooms, schedules and supplies",5,95,Ag
+cir,Research and test surgical techniques,7,42,Ci Cq
+enf,"Record vital signs, clinical data and reports for each patient",28,95,Ag Ia
+enf,"Prepare and administer medication, and watch for reactions and side effects",16,50,Hu Ag
+enf,"Care for and treat patients, and monitor their diet and activity",17,50,Hu Ia
+enf,"Observe symptoms and changes in condition, and report them",8,75,Eb Ag Dx
+enf,"Coordinate the care plan with doctors and the rest of the team, and adjust it",13,50,Ag
+enf,"Prepare patients and assist with examinations, tests and treatments",6,50,Hu
+enf,"Prepare rooms, sterile supplies and equipment, and restock",5,75,Hu
+enf,Explain care and prevention to patients and families,4,75,Ia
+enf,Supervise nursing assistants and train staff or students,3,25,Ia Ag
+cui,"Wash, dress and groom people who need care, and help them to the bathroom",26,50,Hu
+cui,"Lift, turn and move the person between bed, chair and stretcher",15,75,Hu
+cui,Prepare or serve meals and help with eating and drinking,15,58,Hu
+cui,"Make beds, clean, do laundry, cook or shop",16,75,Hu
+cui,"Talk, give emotional support and help the person communicate",10,33,Ia
+cui,"Give medication reminders, take vital signs and observe symptoms",7,82,Eb Ia
+cui,"Note down care and changes, and report them to nursing staff, supervisors or family",6,95,Ia
+cui,"Accompany the person on walks or in exercises, and take them to appointments and outings",5,50,Hu
+psi,"Hold therapy or counseling sessions with individuals, families or groups",38,50,Ia
+psi,"Interview the patient, take a history and assess the risk of harm to self or others",11,50,Ia
+psi,Administer and interpret psychological tests and formulate the diagnosis,9,75,Ia
+psi,"Design the treatment plan, evaluate its effect and adjust it",8,50,Ia
+psi,"Write session notes, reports and other patient documentation",18,95,Ia
+psi,Consult other professionals about cases and refer to specialists or services,5,50,Ag
+psi,"Supervise and train residents, interns or other therapists",6,25,Ia Ed
+psi,Read recent research and give talks or prevention programs,5,58,Ia
+far,"Review prescriptions: accuracy, suitability, dose and interactions",20,95,Ag Ia
+far,"Prepare and dispense medicines, or supervise those who do",20,75,Hu Ag
+far,"Explain to patients the use, side effects, interactions and storage of medicines",15,75,Ia
+far,"Give advice on products, monitoring chronic diseases and using measuring devices",8,75,Ia
+far,"Order, receive and store medicines and products",11,75,Ag Hu
+far,Keep pharmacy and controlled substance records,8,95,Ag
+far,"Manage the staff and running of the pharmacy, and maintain its procedures",10,33,Ag
+far,Discuss patients’ treatment with doctors and refer when appropriate,4,50,Ag
+far,Resolve billing problems with insurers,4,82,Ag
+rep,Drive a car or van to take passengers or packages to their destination,52,95,Va
+rep,Load and unload the van and deliver packages,16,75,Hu Va
+rep,"Pick up passengers, help them in and out with their luggage and give them information",9,50,Hu Va
+rep,Consult maps and directions to follow the route,5,95,Va Ag
+rep,"Calculate and collect fares or delivery charges, give receipts and settle the money",5,95,Ag
+rep,"Check the load against the documents and log trips, deliveries and incidents",5,88,Ag
+rep,"Talk to dispatch about jobs, delays or breakdowns",3,95,Ag
+rep,"Inspect, refuel, clean and maintain the vehicle",5,75,Hu
+cam,Drive heavy or articulated trucks by road to deliver goods,55,95,Va
+cam,"Load and unload, or help do so, including waiting at the dock",18,75,Hu
+cam,Maneuver at loading docks and hitch or unhitch trailers,6,75,Va Hu
+cam,"Secure the load with straps, chains or tarps and check that it’s safe",6,75,Hu
+cam,"Check cargo documents, collect signatures and log hours of service",5,95,Ag
+cam,"Inspect the truck, refill fluids, wash it and make emergency repairs",5,50,Hu
+cam,"Check routes, adjust them and communicate by phone, radio or GPS",5,95,Ag
+pil,"Monitor engines, fuel, systems and panel indicators at cruise",30,95,Ag
+pil,Guide the aircraft along the route with the autopilot and flight management computer,17,95,Ag
+pil,"Fly takeoff, approach and landing using controls and instruments, including in poor visibility",13,75,Ag
+pil,"Inspect the aircraft with checklists and verify load, fuel and balance",12,50,Hu Ag
+pil,"Study the weather, choose route, altitude and speed, and file the flight plan",10,95,Ag
+pil,Talk by radio with air traffic control and coordinate with ground staff,8,75,Ag Ia
+pil,"Give instructions to the crew, direct them in flight and inform passengers",5,33,Ia Ag
+pil,"Record flight hours, distances, fuel consumption and incidents",3,95,Ag
+pil,"Respond to emergencies, breakdowns and diversions by changing route, load or schedule",2,50,Ag Agi
+caj,"Scan products, weigh those sold in bulk and calculate the total",33,88,Hu Eb
+caj,"Take payment by cash, card or voucher and give change and a receipt",23,95,Ag
+caj,"Greet customers, answer questions and tell them where products are",12,82,Ia
+caj,"Bag, pack or wrap purchases",8,82,Hu
+caj,"Clean the checkout area, restock nearby shelves and put returned items back",10,75,Hu
+caj,"Process returns, exchanges, refunds and complaints",6,75,Ag
+caj,Count the cash at opening and closing and reconcile it with sales,5,88,Ag Hu
+caj,Answer the phone and call coworkers for help over the PA system,3,95,Ag Ia
+dep,"Greet customers, find out what they need and recommend items",23,67,Ia
+dep,"Arrange, fold, label and display merchandise in the store",23,75,Hu
+dep,"Look for sizes or models in the stockroom, in other stores or by special order",13,75,Hu Ag
+dep,"Calculate the amount, take payment, issue the receipt and bag the items",14,88,Hu Ag
+dep,Explain how to use and care for products and help customers try them,9,50,Ia Hu
+dep,Process exchanges and returns,5,75,Ag
+dep,Count stock and request replenishment,5,88,Ag Hu
+dep,Clean shelves and counters and watch for possible theft,5,75,Hu Eb
+dep,"Open and close the register, balance it and record sales",3,95,Ag
+alm,Read orders on paper or on screen and pick items from the shelves,35,95,Hu
+alm,"Unload and load goods between docks, vehicles and warehouse, by hand or with equipment",18,75,Hu
+alm,Place received goods on shelves and in assigned locations,13,95,Hu
+alm,"Pack orders, protect them for shipping and label the packages",13,88,Hu
+alm,Receive and count goods and check them against invoices or delivery notes,7,88,Hu Ag
+alm,Operate forklifts and other material handling equipment,6,95,Va Hu
+alm,"Take inventory, record movements and report what’s missing",4,95,Ag Hu
+alm,"Check for damage and set aside, return or discard defective items",2,75,Hu
+alm,"Clean and tidy aisles, equipment and storage areas",2,82,Hu
+ope,"Assemble or process parts by repeating the assigned operation, and rotate between stations",33,88,Fo Hu
+ope,"Load and unload parts from machines, conveyor belts and vehicles",17,95,Fo Hu
+ope,"Start up machines, monitor their operation and report faults",15,95,Fo
+ope,Inspect and measure products to check that they meet the specification,10,95,Fo Eb
+ope,"Sort, mark, count and pack finished products",9,95,Fo Hu
+ope,"Carry materials, tools and products between the warehouse and workstations",6,95,Fo Hu
+ope,"Clean, lubricate and make minor repairs to machines and the work area",6,67,Hu Fo
+ope,Read work orders and drawings and record production data,4,95,Ag
+alb,"Spread mortar and lay bricks or blocks in courses, with anchors if needed",30,75,Hu
+alb,"Load, unload and distribute materials and tools around the site",15,75,Hu
+alb,"Measure, mark guidelines and check plumb, level and alignment",11,75,Hu
+alb,"Remove excess mortar, finish joints and smooth concrete or other finishes",12,58,Hu
+alb,Mix mortar or concrete and pour or spread it,9,75,Hu
+alb,"Cut bricks, blocks or pieces with a trowel, hammer or saw",7,75,Hu
+alb,"Put up and take down scaffolding, formwork and shoring; dig and fill trenches",8,50,Hu
+alb,Demolish or remove damaged masonry and clear rubble,5,50,Hu
+alb,"Read plans and calculate courses, angles and materials",3,95,Ia Ag
+ele,"Diagnose electrical faults or leaks with meters, pressure gauges and visual inspection",18,50,Hu Ia
+ele,"Repair or replace cables, switches and outlets, faucets, valves and pipes; unclog drains",24,50,Hu
+ele,"Run conduit and cables and connect them to panels, boxes and equipment",15,50,Hu
+ele,"Cut, bend, join and secure pipes and install plumbing fixtures or appliances",15,50,Hu
+ele,Open holes in walls and floors and work on ladders or in tight spaces,7,50,Hu
+ele,Test the finished installation and check that it meets safety standards,7,67,Hu
+ele,Read plans and map out the route of cables or pipes,5,75,Ag
+ele,"Prepare estimates, order materials and keep records",6,95,Ag
+ele,Supervise helpers and warn of dangerous installations,3,25,Ag Ia
+mec,"Carry out routine maintenance: change oil, filters, spark plugs and batteries",21,75,Hu
+mec,"Take apart, repair or replace engine, transmission, clutch and exhaust parts",23,50,Hu
+mec,"Repair brakes, steering and suspension and align wheels",17,50,Hu
+mec,Locate faults with electronic diagnostic equipment and road tests,12,67,Ag Hu
+mec,"Repair electrical and electronic systems, air conditioning, and power windows",9,50,Hu
+mec,Inspect the vehicle against a checklist and note any damage,7,75,Hu
+mec,Test and adjust repairs to the manufacturer’s specifications,4,67,Hu
+mec,"Talk with customers, review work orders, and estimate costs",5,75,Ag
+mec,Clean and tidy the work area,2,82,Hu
+agr,"Prepare the soil, sow, and fertilize with a tractor and implements",19,95,Ar
+agr,Harvest by hand or by machine,17,75,Ar Hu
+agr,"Plant, prune, weed, and transplant crops with hand tools",15,75,Hu
+agr,"Set up, run, and adjust irrigation systems",9,75,Ar
+agr,"Walk the fields to check for pests, disease, and ripeness, and apply treatments",12,75,Ar
+agr,"Repair and maintain machinery, fences, buildings, and facilities",10,50,Hu
+agr,"Sort, store, load, and transport the harvest",7,75,Hu Va
+agr,"Decide on crops and timing based on soil, weather, market, and budget",4,75,Ag
+agr,"Keep accounts and records, buy supplies, negotiate sales, and manage seasonal workers",7,58,Ag
+gan,Mix and distribute feed and water and make sure they don’t run out,27,95,Ar Hu
+gan,"Clean and disinfect barns, pens, and equipment",18,75,Hu
+gan,"Move, round up, and group animals between pastures, pens, scales, and trucks",14,50,Hu
+gan,"Watch the animals for illness, injuries, or changes in weight",11,75,Eb Ia Ar
+gan,"Repair fences, pens, buildings, and machinery",11,50,Hu
+gan,"Give medicines, vaccines, and parasite treatments, or call the vet",5,50,Hu
+gan,"Manage breeding: mating, insemination, and births",5,25,Hu
+gan,"Mark, shear, castrate, and groom animals",4,50,Hu
+gan,"Record growth, output, and costs, order feed, and negotiate sales",5,75,Ag
+coc,"Wash, peel, and cut vegetables, meat, and fish",23,82,Hu
+coc,"Cook on a griddle, in an oven or fryer, or over a flame, stirring and controlling the temperature",30,75,Hu
+coc,"Weigh, mix, and season ingredients by recipe or by judgment",10,75,Hu
+coc,"Taste, smell, or pierce food to check that it is done",4,42,Hu Eb
+coc,"Portion, garnish, and send plates out to the dining room",13,75,Hu
+coc,"Clean and inspect surfaces, equipment, and serving areas",11,75,Hu
+coc,"Check ingredient quality, rotate stock, and order supplies",4,75,Hu Ag
+coc,"Coordinate kitchen staff, plan menus, and set prices",5,50,Ag
+mar,Carry food and drinks from the kitchen or bar to the tables,25,88,Hu
+mar,Take orders and pass them to the kitchen,14,95,Ia
+mar,Clear plates and glasses and clean tables,17,88,Hu
+mar,"Set tables, restock napkins and condiments, and prepare the dining room",12,82,Hu
+mar,"Present the menu, explain dishes, and recommend food or wine",8,75,Ia
+mar,Prepare the check and take payment,7,95,Ag
+mar,"Make coffee, drinks, salads, or simple desserts",7,82,Hu
+mar,"Greet and seat customers, check that they are satisfied, and solve problems",6,50,Hu Ia
+mar,"Sweep, mop, and check the restrooms",4,75,Hu
+lim,"Sweep, vacuum, mop, and polish floors and carpets by hand or by machine",28,95,Hu
+lim,"Clean and disinfect restrooms and restock paper, soap, and towels",22,75,Hu
+lim,"Dust furniture, equipment, and surfaces",17,75,Hu
+lim,Empty wastebaskets and take trash to the collection point,10,95,Hu
+lim,"Clean windows, glass, mirrors, and walls",9,75,Hu
+lim,"Wash, iron, and change bed linens or towels and tidy rooms",4,75,Hu
+lim,"Prepare products and carts, move them, and order supplies",5,82,Hu Ag
+lim,Move furniture and equipment to clean or set up rooms,3,75,Hu
+lim,"Lock doors and report faults, damage, or lost items",2,82,Hu
+vig,Monitor screens and security systems and check that no one tampers with them,30,95,Eb Ia Ag
+vig,"Make rounds and check doors, windows, and entrances",23,82,Hu
+vig,Control and log people entering and leaving,17,95,Id
+vig,Stay among visitors or employees to keep order,9,33,Hu
+vig,Write daily and incident reports,7,95,Ia
+vig,Screen people and objects with detectors at restricted entrances,4,75,Hu Eb
+vig,"Respond to alarms, give first aid, and call the police or emergency services",3,50,Hu Ag
+vig,"Warn, remove, or detain people who break the rules",2,25,Hu
+vig,"Open and close buildings, answer calls, and escort people",5,75,Hu Ag
+min,Operate the machine that cuts ore and loads it onto cars or conveyors,33,82,Wm Eb Va
+min,Drive the machine to the face and reposition it for new cuts or drill holes,14,75,Wm Eb Va
+min,Check roof and walls and install supports or shoring against cave-ins,15,50,Hu
+min,"Start, adjust, and clean conveyor belts",9,75,Fo Hu
+min,Hang ventilation tubing and curtains,7,58,Hu
+min,Measure methane and check that the air is breathable,4,95,Eb
+min,Monitor the machine’s sounds and movements to detect jams or faults,5,95,Eb
+min,"Grease, adjust, and repair machines and replace cutting teeth",9,50,Hu
+min,"Determine the location, limits, and depth of cuts and drill holes",4,75,Ag
+pet,Watch gauges and operate the controls that regulate drill rotation and pressure,20,88,Ag
+pet,"Connect, raise, and lower sections of pipe with tongs and a winch",20,75,Fo Hu
+pet,"Maintain, grease, and repair pumps, engines, and well machinery",19,50,Hu
+pet,"Move pipes and loads with cranes, winches, or by hand",12,75,Hu
+pet,Prepare drilling mud and control the pumps that circulate it,7,75,Fo Hu Ag
+pet,"Walk and lay pipelines, look for leaks, and repair them",7,50,Hu
+pet,"Case, plug, or regulate wells and recover stuck parts",5,50,Hu Ag Fo
+pet,"Record meters drilled, strata, samples, and materials, and change the bit to suit the ground",5,75,Ag Hu
+pet,Lead and train the crew and check safety equipment,5,25,Ag Ia
+mus,"Practice alone: instrument, voice, sheet music, or memorizing scripts",27,0,
+mus,"Rehearse in a group with musicians, actors, or directors",18,8,Ia
+mus,Perform live for an audience in concerts or theater,13,0,
+mus,"Record music, scenes, or voice-overs in the studio or on set",9,67,Ia
+mus,"Go to auditions, record audition tapes, and negotiate contracts with agents",10,25,Ag
+mus,Teach music or an instrument,8,50,Ed
+mus,Study works and characters and decide how to interpret them,6,33,Ia
+mus,"Compose, arrange, adapt, or write original material",5,75,Ia
+mus,Promote the work through interviews and other activities,4,42,Ag Ia
+pel,"Cut and shape hair with scissors, a razor, or clippers",29,50,Hu
+pel,"Apply color, bleach, perms, or straightening treatments",20,50,Hu
+pel,"Wash, condition, dry, and massage the scalp",13,75,Hu
+pel,"Style, curl, and set hair",12,50,Hu
+pel,"Listen to the client, assess hair and features, and suggest a style or treatment",8,58,Ia
+pel,"Trim beards, mustaches, eyebrows, and facial hair",5,50,Hu
+pel,Clean the station and disinfect the tools,7,82,Hu
+pel,"Book appointments, update client records, and take payment",4,95,Ag
+pel,Sell products and restock supplies,2,75,Ag Hu
+jue,"Read filings, case files, and reports to establish facts and issues",22,75,Ia
+jue,"Preside over hearings, listen to parties and witnesses, and direct the proceedings",17,25,Ia
+jue,Research the rules and precedents that apply to the case,10,95,Ag
+jue,"Write judgments, orders, and reasoned decisions",15,75,Ia
+jue,"Rule on evidence, interim measures, sentences, damages, or custody",7,25,Ia
+jue,"Meet with officials, groups, and citizens to negotiate agreements and hear requests",11,25,Ag Ia
+jue,"Draft, review, and approve regulations, budgets, and public programs",8,50,Ag
+jue,"Lead staff and departments, appoint managers, and oversee results",6,25,Ag
+jue,"Explain decisions and policies in speeches, at events, and in the media",4,33,Ia

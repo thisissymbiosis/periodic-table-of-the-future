@@ -1,0 +1,150 @@
+id,name,field,origin_year,arrival_year,outcome,low_95,low_80,high_80,high_95,p_arrived_2026,inside_95,inside_95_if_arrived,dating
+1,Reflecting sextant,Space,1731,1760,arrived,1732,1733,1897,1985,0.408,1,1,settled by a third
+2,Marine chronometer,Space,1736,1840,arrived,1737,1740,1920,1993,0.378,1,1,settled by a third
+3,Fish farming by artificial fertilization,Biotech and neuro,1765,1874,arrived,1767,1772,1908,1984,0.492,1,1,two agree
+4,Coal gas lighting,Energy,1785,1821,arrived,1788,1793,1940,1999,0.423,1,1,settled by a third
+5,Carbon arc lamp,Energy,1802,1890,arrived,1805,1812,1959,2006,0.358,1,1,settled by a third
+6,Circular knitting machine,Robotics and mobility,1816,1864,arrived,1819,1825,1970,2010,0.321,1,1,two agree
+7,Stepped-drum arithmometer (Thomas type),Artificial intelligence,1820,1872,arrived,1823,1830,1973,2011,0.306,1,1,two agree
+8,Suspended monorail,Robotics and mobility,1825,,pending,1831,1840,1970,2009,0.522,1,,two agree
+9,Vapor-compression ice machine,"Climate, water and food",1834,1892,arrived,1840,1850,1977,2012,0.494,1,1,two agree
+10,Web-fed rotary press,Digital society,1835,1875,arrived,1842,1853,1979,2012,0.526,1,1,one only
+11,Euphonia talking machine,Artificial intelligence,1840,,failed,1849,1861,1983,2014,0.565,1,,two agree
+12,Steam hammer,Robotics and mobility,1840,1856,arrived,1850,1862,1984,2014,0.558,1,1,two agree
+13,Avery’s reflector lamp,Medicine and longevity,1846,,failed,1856,1868,1988,2015,0.533,1,,two agree
+14,Soda process paper pulp,Materials and making,1851,1866,arrived,1860,1872,1991,2016,0.515,1,1,one only
+15,Steam-powered airship,Space,1852,,failed,1862,1875,1991,2016,0.56,1,,two agree
+16,Urban pneumatic mail,Digital society,1853,1884,arrived,1863,1877,1993,2017,0.536,1,1,settled by a third
+17,Aniline dyes,Materials and making,1856,1868,arrived,1863,1872,1989,2016,0.519,1,1,two agree
+18,Rechargeable lead battery,Energy,1859,1910,arrived,1866,1875,1990,2016,0.53,1,1,two agree
+19,Parkesine,Materials and making,1862,,failed,1867,1874,1989,2016,0.495,1,,two agree
+20,Liernur’s pneumatic sewer system,"Climate, water and food",1869,,failed,1874,1881,1987,2015,0.559,1,,two agree
+21,Grafting vines onto American rootstock,Biotech and neuro,1871,1889,arrived,1876,1883,1990,2016,0.527,1,1,two agree
+22,Railway lighting with Pintsch gas,Energy,1871,1897,arrived,1876,1881,1978,2011,0.642,1,1,two agree
+23,Kelvin’s deep-sea sounding machine,Space,1872,1880,arrived,1878,1886,1990,2016,0.603,1,1,settled by a third
+24,Refrigerated meat shipping,"Climate, water and food",1876,1895,arrived,1880,1886,1988,2015,0.625,1,1,settled by a third
+25,Kelvin’s compensated magnetic compass,Space,1876,1887,arrived,1880,1886,1989,2016,0.636,1,1,two agree
+26,Brewer’s yeast against insects,Biotech and neuro,1879,,failed,1883,1889,1989,2016,0.639,1,,two agree
+27,Parabolic solar dish with engine,Energy,1884,,pending,1888,1892,1987,2015,0.664,1,,settled by a third
+28,Comptometer,Artificial intelligence,1885,1909,arrived,1889,1894,1989,2016,0.642,1,1,two agree
+29,Cowles electric furnace for aluminum alloys,Materials and making,1885,1887,arrived,1888,1893,1985,2014,0.693,0,0,settled by a third
+30,Ozonation of drinking water,"Climate, water and food",1886,1970,arrived,1890,1895,1992,2017,0.588,1,1,settled by a third
+31,Linotype,Digital society,1886,1896,arrived,1889,1894,1985,2014,0.707,1,1,two agree
+32,Welsbach incandescent mantle,Energy,1886,1893,arrived,1890,1894,1989,2015,0.653,1,1,settled by a third
+33,Gold cyanidation,Materials and making,1887,1895,arrived,1889,1892,1978,2011,0.719,1,1,two agree
+34,Fungus against the chinch bug,Biotech and neuro,1889,,failed,1891,1893,1978,2011,0.713,1,,two agree
+35,Direct multiplication calculator (Millionaire),Artificial intelligence,1889,1905,arrived,1891,1894,1984,2014,0.654,1,1,two agree
+36,Boynton bicycle railroad,Robotics and mobility,1890,,failed,1892,1895,1981,2012,0.712,1,,two agree
+37,High-frequency lamp without a filament,Energy,1891,,pending,1893,1896,1985,2014,0.684,1,,two agree
+38,Carborundum,Materials and making,1891,1910,arrived,1893,1895,1979,2011,0.727,1,1,settled by a third
+39,Calcium carbide from an electric furnace,Materials and making,1892,1898,arrived,1894,1896,1980,2012,0.738,1,1,two agree
+40,Galalith,Materials and making,1893,1923,arrived,1895,1897,1980,2012,0.741,1,1,settled by a third
+41,Escalator,Robotics and mobility,1896,1950,arrived,1898,1901,1983,2013,0.737,1,1,one only
+42,Artificial insemination of cattle,Biotech and neuro,1899,1950,arrived,1901,1904,1982,2012,0.756,1,1,settled by a third
+43,High-pressure food processing,"Climate, water and food",1899,,pending,1901,1904,1987,2014,0.713,1,,two agree
+44,Optical sound recorded on film,Digital society,1900,1930,arrived,1902,1905,1982,2012,0.778,1,1,two agree
+45,Transoceanic radiotelegraphy,Digital society,1901,1914,arrived,1903,1906,1983,2012,0.772,1,1,settled by a third
+46,Air conditioning with humidity control,"Climate, water and food",1902,1952,arrived,1904,1907,1988,2015,0.73,1,1,two agree
+47,Electrical anesthesia,Medicine and longevity,1902,,failed,1904,1907,1988,2015,0.67,1,,two agree
+48,Gasoline-powered airplane,Space,1903,1916,arrived,1905,1908,1989,2015,0.698,1,1,two agree
+49,Dry steam geothermal power plant,Energy,1904,1973,arrived,1906,1909,1986,2014,0.75,1,1,settled by a third
+50,Tungsten filament lamp,Energy,1904,1914,arrived,1906,1909,1986,2014,0.75,1,1,two agree
+51,Ship detection radar,Space,1904,1945,arrived,1906,1909,1990,2015,0.694,1,1,one only
+52,Bakelite,Materials and making,1907,1918,arrived,1909,1911,1984,2013,0.762,1,1,two agree
+53,Magnetic levitation train,Robotics and mobility,1912,,pending,1914,1917,1990,2015,0.743,1,,settled by a third
+54,Coal liquefaction,Energy,1913,,pending,1915,1919,1991,2016,0.749,1,,settled by a third
+55,Quick-freezing of food,"Climate, water and food",1917,1950,arrived,1919,1922,1995,2017,0.725,1,1,settled by a third
+56,Loewe 3NF integrated multiple tube,Computing,1926,1927,arrived,1928,1930,1995,2017,0.736,0,1,two agree
+57,Plant breeding by radiation-induced mutation,Biotech and neuro,1928,1968,arrived,1930,1932,1993,2016,0.764,1,1,two agree
+58,Bacillus thuringiensis insecticide,Biotech and neuro,1929,1982,arrived,1931,1933,1993,2016,0.757,1,1,two agree
+59,Magnetic drum memory,Computing,1932,1953,arrived,1933,1935,1991,2015,0.778,1,1,two agree
+60,Prefabricated enameled steel house,"Climate, water and food",1933,,failed,1935,1938,2004,2020,0.628,1,,two agree
+61,Plastic-backed magnetic tape,Computing,1935,1950,arrived,1936,1938,1994,2016,0.76,1,1,two agree
+62,Fuller’s one-piece prefabricated bathroom,"Climate, water and food",1936,,failed,1938,1941,2005,2020,0.614,1,,two agree
+63,Short-term medical hibernation,Medicine and longevity,1937,2014,arrived,1939,1942,2006,2021,0.546,1,1,one only
+64,Cavity magnetron,Computing,1938,1943,arrived,1939,1941,1997,2018,0.731,1,1,two agree
+65,Electroconvulsive therapy,Medicine and longevity,1938,1941,arrived,1940,1943,2006,2021,0.537,1,1,settled by a third
+66,Portable solar still for lifeboats,"Climate, water and food",1942,1946,arrived,1944,1946,2006,2021,0.59,1,1,one only
+67,Decca hyperbolic navigator,Space,1942,1960,arrived,1944,1946,2005,2020,0.638,1,1,settled by a third
+68,Binary cycle geothermal power plant,Energy,1943,2007,arrived,1945,1947,2004,2020,0.658,1,1,settled by a third
+69,Artificial kidney,Medicine and longevity,1943,1988,arrived,1945,1947,2005,2020,0.589,1,1,two agree
+70,Microbial oil recovery,Biotech and neuro,1947,,pending,1949,1951,2004,2020,0.666,1,,two agree
+71,Bipolar transistor,Computing,1947,1958,arrived,1948,1950,2003,2019,0.692,1,1,two agree
+72,General-purpose electronic analog computer,Artificial intelligence,1947,1955,arrived,1949,1951,2005,2020,0.664,1,1,two agree
+73,Fotoform photoetchable glass,Materials and making,1947,,pending,1948,1950,2002,2019,0.711,1,,settled by a third
+74,Portable medical monitor with radio,Medicine and longevity,1948,1970,arrived,1950,1952,2007,2021,0.579,1,1,two agree
+75,Hydraulic computer of the economy (MONIAC),Artificial intelligence,1949,,failed,1951,1953,2005,2020,0.66,1,,two agree
+76,Free hemoglobin as a blood substitute,Medicine and longevity,1949,,pending,1951,1953,2007,2021,0.569,1,,settled by a third
+77,Live attenuated polio vaccine,Medicine and longevity,1950,1961,arrived,1952,1954,2008,2021,0.59,1,1,two agree
+78,Embryo transfer in cattle,Biotech and neuro,1951,1978,arrived,1953,1955,2006,2020,0.683,1,1,two agree
+79,Titania-nucleated glass-ceramic,Materials and making,1952,1960,arrived,1954,1955,2004,2020,0.727,1,1,two agree
+80,Numerically controlled machine tool,Robotics and mobility,1952,1983,arrived,1954,1956,2008,2021,0.645,1,1,two agree
+81,Bacterial leaching of copper and uranium,Biotech and neuro,1954,1966,arrived,1956,1958,2007,2021,0.677,1,1,two agree
+82,Plant-based meat from textured soy,"Climate, water and food",1954,1973,arrived,1956,1959,2010,2022,0.622,1,1,two agree
+83,Cryotron (superconducting switch),Computing,1954,,failed,1955,1957,2004,2020,0.743,1,,two agree
+84,Tiltrotor aircraft,Space,1954,2008,arrived,1956,1959,2010,2022,0.633,1,1,two agree
+85,Core rope memory,Computing,1957,1967,arrived,1959,1960,2006,2020,0.726,1,1,two agree
+86,Flexible retort pouch,"Climate, water and food",1959,1973,arrived,1961,1964,2012,2022,0.591,1,1,two agree
+87,MOS transistor,Computing,1959,1972,arrived,1961,1962,2006,2020,0.734,1,1,two agree
+88,Analog circuit perceptron (Mark I),Artificial intelligence,1959,,failed,1961,1963,2010,2022,0.658,1,,two agree
+89,Programmable industrial robot,Robotics and mobility,1959,1983,arrived,1961,1964,2011,2022,0.607,1,1,two agree
+90,Fuel cell vehicle,Robotics and mobility,1959,,pending,1961,1964,2011,2022,0.606,1,,one only
+91,Amateur atomic gardening,Biotech and neuro,1960,,failed,1962,1964,2010,2022,0.644,1,,two agree
+92,Automated legal research,Digital society,1960,1984,arrived,1962,1964,2009,2021,0.691,1,1,settled by a third
+93,Teaching on PLATO terminals,Digital society,1960,,failed,1962,1964,2009,2021,0.693,1,,two agree
+94,Ion thruster for spacecraft,Space,1962,2000,arrived,1964,1967,2012,2023,0.614,1,1,two agree
+95,Interactive computer-aided design,Robotics and mobility,1962,1986,arrived,1964,1967,2012,2023,0.598,1,1,two agree
+96,Automated warehouse with stacker cranes,Robotics and mobility,1962,1985,arrived,1964,1967,2012,2023,0.599,1,1,two agree
+97,Fiber-reinforced concrete,Materials and making,1963,1980,arrived,1965,1967,2009,2021,0.695,1,1,one only
+98,Plasma display panel,Computing,1964,2007,arrived,1966,1968,2010,2022,0.692,1,1,two agree
+99,Fan-in-wing aircraft,Space,1964,,pending,1966,1969,2013,2023,0.601,1,,two agree
+100,Shale gas from hydraulic fracturing,Energy,1965,2010,arrived,1967,1970,2013,2023,0.594,1,1,settled by a third
+101,Mail sorter with optical character reading,Artificial intelligence,1965,1984,arrived,1967,1969,2012,2022,0.629,1,1,two agree
+102,Implantable artificial lung,Medicine and longevity,1965,,pending,1967,1970,2013,2023,0.552,1,,one only
+103,Fructose syrup made with immobilized enzyme,Biotech and neuro,1969,1978,arrived,1971,1973,2014,2023,0.617,1,1,two agree
+104,Implantable automatic defibrillator,Medicine and longevity,1969,1998,arrived,1971,1974,2015,2023,0.518,1,1,two agree
+105,Nuclear pacemaker,Medicine and longevity,1969,,failed,1971,1974,2015,2023,0.521,1,,two agree
+106,CCD image sensor,Computing,1970,1986,arrived,1972,1974,2012,2022,0.699,1,1,two agree
+107,Floppy disk,Computing,1970,1982,arrived,1972,1974,2012,2022,0.697,1,1,two agree
+108,CCD data memory,Computing,1970,,failed,1972,1973,2012,2022,0.7,1,,two agree
+109,Videodisc,Digital society,1972,,pending,1974,1976,2015,2023,0.63,1,,two agree
+110,Automated clearing house,Digital society,1972,2001,arrived,1974,1976,2015,2023,0.629,1,1,two agree
+111,Spirulina algae as a protein source,"Climate, water and food",1974,,pending,1976,1979,2017,2024,0.555,1,,two agree
+112,Laser fusion,Energy,1974,,pending,1976,1979,2016,2024,0.574,1,,two agree
+113,Electricity storage using hydrogen,Energy,1974,,pending,1976,1979,2016,2024,0.572,1,,settled by a third
+114,Automatic biometric identification of people,Artificial intelligence,1974,2004,arrived,1976,1979,2016,2024,0.587,1,1,two agree
+115,Electrophoretic display (electronic paper),Computing,1975,2010,arrived,1977,1979,2014,2023,0.669,1,1,two agree
+116,Debit cards in stores,Digital society,1975,2004,arrived,1977,1979,2016,2024,0.609,1,1,two agree
+117,Solar power satellite with microwave transmission,Energy,1975,,pending,1977,1980,2017,2024,0.569,1,,two agree
+118,Direct-to-home satellite broadcasting,Space,1975,1997,arrived,1977,1980,2017,2024,0.563,1,1,two agree
+119,Continuous fiber ceramic composites,Materials and making,1975,2018,arrived,1977,1979,2015,2023,0.641,1,1,settled by a third
+120,Electronic speech device for people who cannot speak,Medicine and longevity,1975,1990,arrived,1977,1980,2017,2024,0.522,1,1,two agree
+121,Open rotor engine (propfan),Space,1976,,pending,1978,1981,2017,2024,0.554,1,,two agree
+122,Interactive neighborhood television over optical fiber,Digital society,1978,,failed,1980,1983,2017,2024,0.583,1,,two agree
+123,GPS satellite positioning,Space,1978,1998,arrived,1980,1983,2018,2024,0.542,1,1,two agree
+124,Expert system for mineral exploration (PROSPECTOR),Artificial intelligence,1979,,failed,1981,1984,2018,2024,0.553,1,,one only
+125,Home shopping by television,Digital society,1981,1993,arrived,1983,1986,2018,2024,0.554,1,1,two agree
+126,In vitro fertilization in cattle,Biotech and neuro,1982,2010,arrived,1984,1986,2018,2024,0.571,1,1,two agree
+127,Synthetic seed from encapsulated embryos,Biotech and neuro,1982,,pending,1984,1986,2018,2024,0.57,1,,two agree
+128,Fuzzy logic train control,Artificial intelligence,1982,,pending,1984,1987,2019,2024,0.528,1,,one only
+129,Optical passport reader,Artificial intelligence,1984,2003,arrived,1986,1989,2019,2024,0.538,1,1,one only
+130,Fully integrated unstaffed factory,Robotics and mobility,1984,,pending,1987,1989,2020,2025,0.485,1,,one only
+131,Light box for seasonal depression,Medicine and longevity,1984,2004,arrived,1987,1989,2020,2025,0.441,1,1,settled by a third
+132,Fenfluramine-phentermine combination,Medicine and longevity,1984,1996,arrived,1987,1989,2020,2025,0.443,1,1,two agree
+133,Expert system for business strategy (Alacrity),Artificial intelligence,1986,,failed,1988,1991,2020,2025,0.523,1,,one only
+134,Fused filament 3D printing,Robotics and mobility,1988,2014,arrived,1990,1993,2021,2025,0.48,1,1,two agree
+135,Submerged membrane bioreactor,"Climate, water and food",1989,2009,arrived,1992,1994,2021,2025,0.437,1,1,two agree
+136,Commercial data mining,Artificial intelligence,1990,1998,arrived,1992,1995,2021,2025,0.478,1,1,one only
+137,Manufacturing with glued and cut sheets,Robotics and mobility,1991,1994,arrived,1993,1996,2021,2025,0.451,1,1,settled by a third
+138,Digital Compact Cassette (DCC),Digital society,1992,,failed,1994,1996,2021,2025,0.482,1,,two agree
+139,Card fraud detection with neural networks,Artificial intelligence,1992,1996,arrived,1994,1997,2021,2025,0.448,1,1,two agree
+140,Duralcan cast aluminum with ceramic particles,Materials and making,1993,,pending,1995,1997,2021,2025,0.532,1,,settled by a third
+141,Diffusion tensor imaging,Medicine and longevity,1994,2019,arrived,1996,1998,2022,2025,0.398,1,1,two agree
+142,Plasma gasification of waste,"Climate, water and food",1997,,pending,1999,2001,2023,2025,0.37,1,,two agree
+143,Fluorescent multilayer disc (FMD),Computing,1999,,failed,2001,2002,2022,2025,0.483,1,,two agree
+144,Microscopic probe memory (Millipede),Computing,1999,,failed,2001,2002,2022,2025,0.483,1,,settled by a third
+145,Inflatable braking shield,Space,2000,,pending,2002,2004,2023,2026,0.381,1,,two agree
+146,Podcast,Digital society,2001,2009,arrived,2003,2005,2023,2026,0.42,1,1,one only
+147,Spider silk in goat’s milk (BioSteel),Biotech and neuro,2002,,pending,2004,2006,2023,2026,0.399,1,,two agree
+148,Carbon nanotube electrical cable,Materials and making,2002,,pending,2004,2005,2023,2026,0.437,1,,two agree
+149,Real-time social media search engine,Digital society,2008,2010,arrived,2010,2011,2024,2026,0.329,1,1,one only
