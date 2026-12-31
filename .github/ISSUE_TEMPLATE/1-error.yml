@@ -1,0 +1,28 @@
+name: "Something is wrong · Hay un error"
+description: "A date, a figure or an article that is not right · Una fecha, una cifra o un artículo que no está bien"
+title: "[Error] "
+body:
+  - type: input
+    attributes:
+      label: "Table and row · Tabla y fila"
+      description: "For example: past_cases, id 42 · Por ejemplo: casos_del_pasado, id 42"
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: "What is wrong · Qué está mal"
+      description: "What it says and what it should say · Qué dice y qué debería decir"
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: "Source · Fuente"
+      description: "A link or a full reference · Un enlace o una referencia completa"
+    validations:
+      required: true
+  - type: checkboxes
+    attributes:
+      label: "Permission · Permiso"
+      options:
+        - label: "I have read CONTRIBUTING.md and agree · He leído CONTRIBUTING.md y estoy de acuerdo"
+          required: true
